@@ -1,0 +1,23 @@
+17:01:03 final_run e4 P-tucker 5 -> <local path>\D3_causal_rl\results\final
+[e4_runs P-tucker s5] it 5 ep 80: ret -1.692 L 1.542 cost 3.0 H/I/R 1.4/3.1/1.8 ent 0.19 kl 0.0002 t 6.6s
+[e4_runs P-tucker s5] it 10 ep 160: ret -1.404 L 1.326 cost 1.6 H/I/R 0.7/1.8/0.9 ent 0.12 kl 0.0011 t 6.1s
+[e4_runs P-tucker s5] it 15 ep 240: ret -1.287 L 1.158 cost 2.6 H/I/R 1.2/3.2/1.2 ent 0.12 kl 0.0007 t 8.2s
+[e4_runs P-tucker s5] it 20 ep 320: ret -1.325 L 1.207 cost 2.4 H/I/R 1.1/3.7/0.6 ent 0.12 kl 0.0007 t 8.4s
+[e4_runs P-tucker s5] it 25 ep 400: ret -1.196 L 1.086 cost 2.2 H/I/R 1.3/2.3/0.6 ent 0.10 kl 0.0001 t 7.1s
+[e4_runs P-tucker s5] it 30 ep 480: ret -1.301 L 1.182 cost 2.4 H/I/R 1.0/5.2/0.1 ent 0.09 kl 0.0013 t 8.7s
+[e4_runs P-tucker s5] it 35 ep 560: ret -1.139 L 1.010 cost 2.6 H/I/R 1.4/3.8/0.4 ent 0.08 kl 0.0013 t 8.7s
+[e4_runs P-tucker s5] it 40 ep 640: ret -1.230 L 1.079 cost 3.0 H/I/R 1.4/5.4/0.4 ent 0.09 kl 0.0006 t 9.8s
+[e4_runs P-tucker s5] it 45 ep 720: ret -1.226 L 1.021 cost 4.1 H/I/R 2.4/5.2/0.7 ent 0.11 kl 0.0016 t 10.9s
+[e4_runs P-tucker s5] it 50 ep 800: ret -1.502 L 1.280 cost 4.4 H/I/R 3.3/3.7/0.4 ent 0.10 kl 0.0005 t 8.2s
+[e4_runs P-tucker s5] it 55 ep 880: ret -1.326 L 1.196 cost 2.6 H/I/R 1.6/3.6/0.2 ent 0.07 kl -0.0000 t 9.6s
+[e4_runs P-tucker s5] it 60 ep 960: ret -1.212 L 1.081 cost 2.6 H/I/R 0.9/6.6/0.2 ent 0.07 kl -0.0001 t 10.7s
+[e4_runs P-tucker s5] it 65 ep 1040: ret -1.205 L 1.038 cost 3.3 H/I/R 0.7/9.9/0.4 ent 0.07 kl 0.0008 t 13.1s
+[e4_runs P-tucker s5] it 70 ep 1120: ret -1.178 L 1.080 cost 2.0 H/I/R 0.4/5.9/0.1 ent 0.04 kl 0.0006 t 10.5s
+[e4_runs P-tucker s5] it 75 ep 1200: ret -1.053 L 0.988 cost 1.3 H/I/R 0.2/4.3/0.1 ent 0.03 kl 0.0012 t 7.3s
+[e4_runs P-tucker s5] it 80 ep 1280: ret -1.294 L 1.215 cost 1.6 H/I/R 0.2/5.3/0.0 ent 0.03 kl 0.0004 t 8.3s
+[e4_runs P-tucker s5] it 85 ep 1360: ret -1.064 L 0.977 cost 1.8 H/I/R 0.2/6.0/0.1 ent 0.03 kl 0.0006 t 9.5s
+[e4_runs P-tucker s5] it 90 ep 1440: ret -1.241 L 1.133 cost 2.2 H/I/R 0.2/7.8/0.1 ent 0.03 kl -0.0006 t 6.4s
+[e4_runs P-tucker s5] it 95 ep 1520: ret -1.269 L 1.155 cost 2.3 H/I/R 0.1/8.6/0.0 ent 0.03 kl 0.0012 t 6.7s
+[e4_runs P-tucker s5] it 100 ep 1600: ret -1.115 L 0.972 cost 2.9 H/I/R 0.2/10.6/0.1 ent 0.03 kl 0.0007 t 7.1s
+done P-tucker seed 5: 865 s
+17:15:32 done e4 P-tucker 5

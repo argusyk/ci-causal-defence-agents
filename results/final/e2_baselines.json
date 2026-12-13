@@ -1,0 +1,9 @@
+{
+ "b2_selected": {
+  "n_harden": 1,
+  "n_iso": 99,
+  "m_quiet": 99,
+  "policy": "B2(n_harden=1,n_iso=99,m_quiet=99)"
+ },
+ "note": "frozen B2 thresholds copied from results/FROZEN_CONFIG.json (baselines.B2_selected) for e7_detector.evaluate; not re-tuned. Final E2 results: e2_episodes_seed*.csv"
+}

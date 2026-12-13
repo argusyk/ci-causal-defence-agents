@@ -1,0 +1,23 @@
+13:21:16 final_run e4 P-cm-M1 4 -> <local path>\D3_causal_rl\results\final
+[e4_runs P-cm-M1 s4] it 5 ep 80: ret -1.427 L 1.198 cost 4.6 H/I/R 2.5/3.4/2.4 ent 0.22 kl 0.0012 t 7.6s
+[e4_runs P-cm-M1 s4] it 10 ep 160: ret -1.712 L 1.522 cost 3.8 H/I/R 1.8/3.4/2.2 ent 0.18 kl 0.0001 t 5.9s
+[e4_runs P-cm-M1 s4] it 15 ep 240: ret -1.529 L 1.345 cost 3.7 H/I/R 1.9/2.6/2.2 ent 0.17 kl -0.0006 t 8.3s
+[e4_runs P-cm-M1 s4] it 20 ep 320: ret -1.442 L 1.246 cost 3.9 H/I/R 2.2/4.7/1.1 ent 0.19 kl 0.0011 t 7.4s
+[e4_runs P-cm-M1 s4] it 25 ep 400: ret -1.232 L 0.972 cost 5.2 H/I/R 3.5/4.1/1.4 ent 0.19 kl 0.0024 t 7.1s
+[e4_runs P-cm-M1 s4] it 30 ep 480: ret -1.321 L 1.081 cost 4.8 H/I/R 3.2/3.4/1.6 ent 0.17 kl 0.0003 t 6.5s
+[e4_runs P-cm-M1 s4] it 35 ep 560: ret -1.231 L 0.950 cost 5.6 H/I/R 3.8/4.1/1.6 ent 0.18 kl 0.0034 t 7.5s
+[e4_runs P-cm-M1 s4] it 40 ep 640: ret -1.228 L 0.943 cost 5.7 H/I/R 4.1/4.6/0.9 ent 0.19 kl 0.0009 t 9.2s
+[e4_runs P-cm-M1 s4] it 45 ep 720: ret -1.288 L 1.003 cost 5.7 H/I/R 4.1/3.8/1.4 ent 0.17 kl 0.0012 t 8.1s
+[e4_runs P-cm-M1 s4] it 50 ep 800: ret -1.358 L 1.120 cost 4.8 H/I/R 3.5/3.7/0.7 ent 0.13 kl 0.0025 t 7.9s
+[e4_runs P-cm-M1 s4] it 55 ep 880: ret -1.299 L 0.992 cost 6.1 H/I/R 5.0/3.3/0.6 ent 0.14 kl 0.0009 t 7.1s
+[e4_runs P-cm-M1 s4] it 60 ep 960: ret -1.067 L 0.866 cost 4.0 H/I/R 3.3/1.4/0.7 ent 0.09 kl 0.0010 t 5.7s
+[e4_runs P-cm-M1 s4] it 65 ep 1040: ret -1.388 L 1.155 cost 4.7 H/I/R 3.7/1.9/1.0 ent 0.09 kl 0.0012 t 5.8s
+[e4_runs P-cm-M1 s4] it 70 ep 1120: ret -1.077 L 0.908 cost 3.4 H/I/R 2.6/1.4/0.8 ent 0.08 kl 0.0016 t 5.7s
+[e4_runs P-cm-M1 s4] it 75 ep 1200: ret -0.964 L 0.772 cost 3.8 H/I/R 3.3/1.0/0.6 ent 0.08 kl 0.0006 t 5.7s
+[e4_runs P-cm-M1 s4] it 80 ep 1280: ret -1.176 L 0.958 cost 4.4 H/I/R 4.0/0.9/0.3 ent 0.07 kl 0.0005 t 6.7s
+[e4_runs P-cm-M1 s4] it 85 ep 1360: ret -1.254 L 1.103 cost 3.0 H/I/R 2.8/0.6/0.1 ent 0.06 kl 0.0002 t 4.9s
+[e4_runs P-cm-M1 s4] it 90 ep 1440: ret -0.979 L 0.769 cost 4.2 H/I/R 3.9/1.1/0.1 ent 0.08 kl 0.0032 t 5.8s
+[e4_runs P-cm-M1 s4] it 95 ep 1520: ret -0.866 L 0.746 cost 2.4 H/I/R 1.9/0.8/0.6 ent 0.05 kl 0.0006 t 5.5s
+[e4_runs P-cm-M1 s4] it 100 ep 1600: ret -1.185 L 1.039 cost 2.9 H/I/R 2.6/0.7/0.2 ent 0.05 kl -0.0004 t 5.8s
+done P-cm-M1 seed 4: 679 s
+13:32:40 done e4 P-cm-M1 4

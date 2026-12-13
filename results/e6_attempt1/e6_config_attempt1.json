@@ -1,0 +1,8 @@
+{
+ "blue_variant": "P-cm-M1",
+ "selected_by": "highest seed-mean evaluation return of the six PPO variants (E4)",
+ "n_train_episodes": 1600,
+ "R": 2,
+ "N_RED": 256,
+ "N_BLUE": 320
+}

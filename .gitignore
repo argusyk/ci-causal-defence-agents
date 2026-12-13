@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pth
+.venv/
+results/cache/
+results/final/_resume/
+results/final/scheduler.lock
+# not distributed (see README, "Not included"): development PPO rollout buffers and development E3 rollouts
+results/e4_runs/*/last_data*.npz
+results/e4_pilot*/*/last_data*.npz
+results/r12_runs/*/last_data*.npz
+results/e3_rollouts_seed[012].npz

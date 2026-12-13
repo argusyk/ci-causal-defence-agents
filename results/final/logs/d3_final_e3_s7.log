@@ -1,0 +1,28 @@
+13:11:19 final_run e3 7 -> <local path>\D3_causal_rl\results\final
+seed 7 W=1 n=800 sub=0: SHD(M1)=7 SHD(oracle)=18 edges=18
+seed 7 W=5 n=800 sub=0: SHD(M1)=5 SHD(oracle)=18 edges=22
+seed 7 W=10 n=50 sub=0: SHD(M1)=8 SHD(oracle)=15 edges=13
+seed 7 W=10 n=50 sub=1: SHD(M1)=7 SHD(oracle)=16 edges=16
+seed 7 W=10 n=50 sub=2: SHD(M1)=8 SHD(oracle)=17 edges=15
+seed 7 W=10 n=50 sub=3: SHD(M1)=8 SHD(oracle)=17 edges=17
+seed 7 W=10 n=50 sub=4: SHD(M1)=5 SHD(oracle)=18 edges=16
+seed 7 W=10 n=50 sub=5: SHD(M1)=9 SHD(oracle)=16 edges=16
+seed 7 W=10 n=50 sub=6: SHD(M1)=7 SHD(oracle)=16 edges=14
+seed 7 W=10 n=50 sub=7: SHD(M1)=7 SHD(oracle)=18 edges=14
+seed 7 W=10 n=100 sub=0: SHD(M1)=9 SHD(oracle)=14 edges=20
+seed 7 W=10 n=100 sub=1: SHD(M1)=7 SHD(oracle)=18 edges=16
+seed 7 W=10 n=100 sub=2: SHD(M1)=10 SHD(oracle)=13 edges=19
+seed 7 W=10 n=100 sub=3: SHD(M1)=7 SHD(oracle)=16 edges=18
+seed 7 W=10 n=100 sub=4: SHD(M1)=5 SHD(oracle)=18 edges=18
+seed 7 W=10 n=100 sub=5: SHD(M1)=6 SHD(oracle)=17 edges=19
+seed 7 W=10 n=100 sub=6: SHD(M1)=6 SHD(oracle)=17 edges=15
+seed 7 W=10 n=100 sub=7: SHD(M1)=6 SHD(oracle)=17 edges=21
+seed 7 W=10 n=200 sub=0: SHD(M1)=8 SHD(oracle)=15 edges=21
+seed 7 W=10 n=200 sub=1: SHD(M1)=9 SHD(oracle)=14 edges=22
+seed 7 W=10 n=200 sub=2: SHD(M1)=5 SHD(oracle)=18 edges=18
+seed 7 W=10 n=200 sub=3: SHD(M1)=6 SHD(oracle)=17 edges=23
+seed 7 W=10 n=400 sub=0: SHD(M1)=8 SHD(oracle)=15 edges=23
+seed 7 W=10 n=400 sub=1: SHD(M1)=8 SHD(oracle)=15 edges=25
+seed 7 W=10 n=800 sub=0: SHD(M1)=8 SHD(oracle)=15 edges=27
+seed 7 W=20 n=800 sub=0: SHD(M1)=7 SHD(oracle)=16 edges=26
+13:30:25 done e3 7

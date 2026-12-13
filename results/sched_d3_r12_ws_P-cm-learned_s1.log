@@ -1,0 +1,22 @@
+[P-cm-learned-ws s1] warm start: acc [0.979 0.976 0.982] harden recall 0.709 critic R2 0.692
+[r12 ws P-cm-learned s1] it 5 ep 80: ret -1.499 L 0.913 cost 11.7 H/I/R 10.4/1.6/1.8 ent 0.22 kl 0.0023 t 7.8s
+[r12 ws P-cm-learned s1] it 10 ep 160: ret -1.211 L 0.799 cost 8.2 H/I/R 7.3/0.6/1.6 ent 0.12 kl 0.0044 t 7.3s
+[r12 ws P-cm-learned s1] it 15 ep 240: ret -1.113 L 0.854 cost 5.2 H/I/R 4.8/0.1/0.7 ent 0.08 kl 0.0001 t 7.1s
+[r12 ws P-cm-learned s1] it 20 ep 320: ret -1.101 L 0.962 cost 2.8 H/I/R 2.7/0.1/0.2 ent 0.04 kl 0.0004 t 4.3s
+[r12 ws P-cm-learned s1] it 25 ep 400: ret -0.975 L 0.778 cost 3.9 H/I/R 3.8/0.1/0.2 ent 0.05 kl -0.0001 t 6.4s
+[r12 ws P-cm-learned s1] it 30 ep 480: ret -1.221 L 1.041 cost 3.6 H/I/R 3.4/0.2/0.4 ent 0.05 kl 0.0013 t 5.9s
+[r12 ws P-cm-learned s1] it 35 ep 560: ret -0.956 L 0.776 cost 3.6 H/I/R 3.5/0.1/0.1 ent 0.06 kl 0.0008 t 6.2s
+[r12 ws P-cm-learned s1] it 40 ep 640: ret -0.918 L 0.729 cost 3.8 H/I/R 3.6/0.4/0.1 ent 0.05 kl 0.0005 t 6.4s
+[r12 ws P-cm-learned s1] it 45 ep 720: ret -1.011 L 0.816 cost 3.9 H/I/R 3.8/0.0/0.2 ent 0.04 kl 0.0017 t 7.1s
+[r12 ws P-cm-learned s1] it 50 ep 800: ret -0.915 L 0.756 cost 3.2 H/I/R 3.1/0.0/0.2 ent 0.04 kl 0.0005 t 6.2s
+[r12 ws P-cm-learned s1] it 55 ep 880: ret -1.271 L 1.155 cost 2.3 H/I/R 2.3/0.1/0.0 ent 0.04 kl 0.0009 t 4.6s
+[r12 ws P-cm-learned s1] it 60 ep 960: ret -1.038 L 0.890 cost 3.0 H/I/R 2.8/0.3/0.2 ent 0.03 kl 0.0004 t 5.3s
+[r12 ws P-cm-learned s1] it 65 ep 1040: ret -1.149 L 0.951 cost 4.0 H/I/R 3.9/0.1/0.0 ent 0.05 kl 0.0009 t 6.3s
+[r12 ws P-cm-learned s1] it 70 ep 1120: ret -0.948 L 0.815 cost 2.7 H/I/R 2.6/0.1/0.2 ent 0.03 kl 0.0007 t 5.0s
+[r12 ws P-cm-learned s1] it 75 ep 1200: ret -1.154 L 1.067 cost 1.8 H/I/R 1.7/0.1/0.1 ent 0.02 kl 0.0011 t 5.0s
+[r12 ws P-cm-learned s1] it 80 ep 1280: ret -0.875 L 0.792 cost 1.7 H/I/R 1.6/0.2/0.1 ent 0.02 kl 0.0007 t 4.2s
+[r12 ws P-cm-learned s1] it 85 ep 1360: ret -1.194 L 1.084 cost 2.2 H/I/R 2.1/0.0/0.1 ent 0.02 kl 0.0000 t 5.1s
+[r12 ws P-cm-learned s1] it 90 ep 1440: ret -0.974 L 0.901 cost 1.5 H/I/R 1.4/0.0/0.1 ent 0.01 kl 0.0010 t 3.5s
+[r12 ws P-cm-learned s1] it 95 ep 1520: ret -1.058 L 0.954 cost 2.1 H/I/R 2.0/0.1/0.1 ent 0.02 kl 0.0008 t 4.2s
+[r12 ws P-cm-learned s1] it 100 ep 1600: ret -1.022 L 0.913 cost 2.2 H/I/R 2.1/0.1/0.2 ent 0.02 kl 0.0002 t 5.6s
+done P-cm-learned-ws seed 1: 571 s

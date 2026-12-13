@@ -1,0 +1,21 @@
+[e4_runs P-scalar s2] it 5 ep 80: ret -1.608 L 1.290 cost 6.4 H/I/R 2.9/3.1/5.3 ent 0.28 kl 0.0014 t 6.6s
+[e4_runs P-scalar s2] it 10 ep 160: ret -1.832 L 1.607 cost 4.5 H/I/R 1.1/2.6/5.5 ent 0.24 kl 0.0009 t 5.5s
+[e4_runs P-scalar s2] it 15 ep 240: ret -1.589 L 1.376 cost 4.3 H/I/R 1.9/2.6/3.4 ent 0.21 kl 0.0009 t 6.9s
+[e4_runs P-scalar s2] it 20 ep 320: ret -1.477 L 1.339 cost 2.8 H/I/R 1.6/2.0/1.4 ent 0.14 kl 0.0010 t 6.4s
+[e4_runs P-scalar s2] it 25 ep 400: ret -1.332 L 1.139 cost 3.9 H/I/R 2.8/1.9/1.2 ent 0.12 kl -0.0002 t 5.8s
+[e4_runs P-scalar s2] it 30 ep 480: ret -1.329 L 1.175 cost 3.1 H/I/R 2.0/1.9/1.2 ent 0.11 kl -0.0000 t 6.1s
+[e4_runs P-scalar s2] it 35 ep 560: ret -1.341 L 1.157 cost 3.7 H/I/R 2.4/2.2/1.4 ent 0.13 kl 0.0005 t 7.0s
+[e4_runs P-scalar s2] it 40 ep 640: ret -1.293 L 1.161 cost 2.6 H/I/R 2.1/1.2/0.6 ent 0.11 kl 0.0022 t 5.7s
+[e4_runs P-scalar s2] it 45 ep 720: ret -1.234 L 1.063 cost 3.4 H/I/R 2.8/1.7/0.5 ent 0.09 kl 0.0011 t 6.2s
+[e4_runs P-scalar s2] it 50 ep 800: ret -1.340 L 1.141 cost 4.0 H/I/R 3.2/1.6/0.7 ent 0.11 kl 0.0011 t 5.5s
+[e4_runs P-scalar s2] it 55 ep 880: ret -1.156 L 0.941 cost 4.3 H/I/R 2.8/3.9/1.0 ent 0.10 kl 0.0028 t 6.5s
+[e4_runs P-scalar s2] it 60 ep 960: ret -1.399 L 1.258 cost 2.8 H/I/R 2.0/1.8/0.8 ent 0.08 kl -0.0001 t 5.1s
+[e4_runs P-scalar s2] it 65 ep 1040: ret -1.075 L 0.945 cost 2.6 H/I/R 2.1/1.1/0.4 ent 0.07 kl 0.0005 t 6.6s
+[e4_runs P-scalar s2] it 70 ep 1120: ret -1.114 L 1.005 cost 2.2 H/I/R 1.8/1.3/0.2 ent 0.06 kl -0.0003 t 5.7s
+[e4_runs P-scalar s2] it 75 ep 1200: ret -1.235 L 1.030 cost 4.1 H/I/R 2.8/4.6/0.4 ent 0.10 kl 0.0003 t 9.8s
+[e4_runs P-scalar s2] it 80 ep 1280: ret -1.418 L 1.241 cost 3.5 H/I/R 2.4/3.4/0.5 ent 0.09 kl 0.0009 t 7.1s
+[e4_runs P-scalar s2] it 85 ep 1360: ret -1.330 L 1.079 cost 5.0 H/I/R 3.6/4.3/0.6 ent 0.12 kl 0.0029 t 7.2s
+[e4_runs P-scalar s2] it 90 ep 1440: ret -1.357 L 1.101 cost 5.1 H/I/R 3.9/4.3/0.3 ent 0.09 kl 0.0024 t 6.7s
+[e4_runs P-scalar s2] it 95 ep 1520: ret -1.197 L 1.005 cost 3.8 H/I/R 3.1/2.6/0.1 ent 0.08 kl 0.0001 t 6.2s
+[e4_runs P-scalar s2] it 100 ep 1600: ret -1.245 L 1.037 cost 4.2 H/I/R 3.1/4.1/0.1 ent 0.09 kl 0.0000 t 6.2s
+done P-scalar seed 2: 649 s

@@ -1,0 +1,26 @@
+{
+ "seed": 4,
+ "wall_s": 301.5835435000008,
+ "b2": {
+  "n_harden": 1,
+  "n_iso": 99,
+  "m_quiet": 99,
+  "policy": "B2(n_harden=1,n_iso=99,m_quiet=99)"
+ },
+ "n_eval": 20,
+ "env": {
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "logical_cpus": 6,
+  "OMP_NUM_THREADS": "1",
+  "date": "2026-12-12 15:37:17",
+  "cpu_percent_at_start": 69.7,
+  "joblib": "1.6.0",
+  "torch": "2.14.0+cpu",
+  "tensorly": "0.10.0",
+  "pandas": "2.3.3",
+  "matplotlib": "3.11.2"
+ }
+}

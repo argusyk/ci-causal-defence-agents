@@ -1,0 +1,22 @@
+[P-scalar-ws s2] warm start: acc [0.976 0.982 0.98 ] harden recall 0.696 critic R2 0.764
+[r12 ws P-scalar s2] it 5 ep 80: ret -1.541 L 0.863 cost 13.6 H/I/R 11.2/2.6/3.9 ent 0.31 kl 0.0016 t 7.7s
+[r12 ws P-scalar s2] it 10 ep 160: ret -1.551 L 1.036 cost 10.3 H/I/R 8.4/2.9/2.4 ent 0.24 kl 0.0014 t 9.4s
+[r12 ws P-scalar s2] it 15 ep 240: ret -1.389 L 0.912 cost 9.5 H/I/R 7.5/3.4/2.4 ent 0.23 kl 0.0002 t 8.1s
+[r12 ws P-scalar s2] it 20 ep 320: ret -1.442 L 1.047 cost 7.9 H/I/R 6.6/1.4/1.9 ent 0.18 kl -0.0001 t 6.5s
+[r12 ws P-scalar s2] it 25 ep 400: ret -1.254 L 0.916 cost 6.8 H/I/R 5.9/1.4/0.9 ent 0.16 kl 0.0014 t 5.6s
+[r12 ws P-scalar s2] it 30 ep 480: ret -1.390 L 0.958 cost 8.6 H/I/R 7.8/1.3/1.0 ent 0.16 kl 0.0009 t 5.7s
+[r12 ws P-scalar s2] it 35 ep 560: ret -1.330 L 0.937 cost 7.9 H/I/R 7.2/1.3/0.6 ent 0.12 kl 0.0007 t 6.2s
+[r12 ws P-scalar s2] it 40 ep 640: ret -1.226 L 0.938 cost 5.8 H/I/R 5.5/0.6/0.2 ent 0.11 kl 0.0018 t 5.2s
+[r12 ws P-scalar s2] it 45 ep 720: ret -1.210 L 0.997 cost 4.3 H/I/R 4.1/0.7/0.1 ent 0.08 kl 0.0008 t 5.4s
+[r12 ws P-scalar s2] it 50 ep 800: ret -1.221 L 1.029 cost 3.8 H/I/R 3.5/0.9/0.2 ent 0.06 kl 0.0011 t 4.4s
+[r12 ws P-scalar s2] it 55 ep 880: ret -1.126 L 0.968 cost 3.2 H/I/R 3.0/0.7/0.0 ent 0.05 kl 0.0010 t 3.9s
+[r12 ws P-scalar s2] it 60 ep 960: ret -1.371 L 1.195 cost 3.5 H/I/R 3.1/0.9/0.3 ent 0.06 kl 0.0002 t 5.0s
+[r12 ws P-scalar s2] it 65 ep 1040: ret -1.057 L 0.879 cost 3.5 H/I/R 2.9/1.9/0.2 ent 0.08 kl 0.0009 t 6.3s
+[r12 ws P-scalar s2] it 70 ep 1120: ret -1.044 L 0.903 cost 2.8 H/I/R 2.5/1.2/0.1 ent 0.06 kl 0.0007 t 4.2s
+[r12 ws P-scalar s2] it 75 ep 1200: ret -1.110 L 0.932 cost 3.6 H/I/R 3.2/1.4/0.1 ent 0.06 kl 0.0001 t 6.3s
+[r12 ws P-scalar s2] it 80 ep 1280: ret -1.262 L 1.082 cost 3.6 H/I/R 3.2/1.0/0.2 ent 0.06 kl 0.0010 t 5.0s
+[r12 ws P-scalar s2] it 85 ep 1360: ret -1.264 L 1.103 cost 3.2 H/I/R 2.8/1.3/0.1 ent 0.06 kl 0.0001 t 4.7s
+[r12 ws P-scalar s2] it 90 ep 1440: ret -1.223 L 1.125 cost 2.0 H/I/R 1.8/0.9/0.0 ent 0.04 kl 0.0000 t 4.6s
+[r12 ws P-scalar s2] it 95 ep 1520: ret -1.064 L 0.959 cost 2.1 H/I/R 1.8/1.2/0.1 ent 0.04 kl 0.0001 t 5.1s
+[r12 ws P-scalar s2] it 100 ep 1600: ret -1.121 L 1.021 cost 2.0 H/I/R 1.7/1.2/0.1 ent 0.04 kl 0.0010 t 5.3s
+done P-scalar-ws seed 2: 587 s

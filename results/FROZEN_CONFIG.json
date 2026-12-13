@@ -1,0 +1,470 @@
+{
+ "status": "FROZEN (coordinator go 2026-12-12)",
+ "written": "2026-12-12 12:33:26",
+ "proposed_written": "2026-12-12 10:41:34",
+ "coordinator_decision": {
+  "date": "2026-12-12",
+  "source": "results/ROUNDS.md, section 'R12 outcome and coordinator decision before the final run'",
+  "primary_rl_variants": [
+   "P-scalar",
+   "P-dec",
+   "P-cm-M1",
+   "P-cm-learned",
+   "P-cm-oracle",
+   "P-tucker"
+  ],
+  "r12_warm_start": "not adopted (pre-registered rules 1 and 2 both fail); development-only secondary result, NOT run on the final seeds",
+  "r12_kstep_attribution": "not informative on development seeds; repeated on the final seeds for the six original variants (100 samples per variant and seed, H in {5, 15})",
+  "N_train_episodes": 1600,
+  "e6": {
+   "blue_variant": "P-cm-M1 (not re-selected on the final seeds)",
+   "N_EXPL": 1536
+  },
+  "e5": "one-epoch attribution (70 samples per variant and seed) + R12 K-step attribution (100 samples, H in {5, 15}) for the six original variants",
+  "e7": "five observation models + the sealed held-out condition (_coordinator/D3_heldout_spec.md)",
+  "final_seeds": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "b2_thresholds": "fixed (n_harden 1, n_iso never, m_quiet never); not re-tuned",
+  "budget": "<= 24 job-h; pause and report if the projection exceeds 28 job-h"
+ },
+ "final_run_estimate_job_h": {
+  "components_job_h": {
+   "E3 (interventions + oracle)": 1.58,
+   "E2 baselines (B0, B1, B1-imputed, B1-alarm, B2)": 0.3,
+   "E4 training (6 variants)": 5.25,
+   "E4 / R12 evaluations": 0.3,
+   "E5 one-epoch + K-step attribution": 0.96,
+   "E6 (exploiters 1536 episodes)": 7.59,
+   "E7 retraining (4 models) + evaluations": 5.38,
+   "E7 held-out condition (assumed: evaluation of the trained policies only)": 0.3
+  },
+  "total_job_h": 21.7,
+  "basis": "mean measured development wall times, 2 workers per job, scaled to 5 seeds"
+ },
+ "final_run_estimate_note": "without the R12 warm-start variants (not run on the final seeds); measured development wall times scaled to 5 seeds; the held-out condition is assumed to be an evaluation of trained policies (0.3 job-h) until the spec is read",
+ "final_seeds": [
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "environment": {
+  "Delta": 120.0,
+  "T_ep": 7200.0,
+  "rtol": 0.0001,
+  "atol_factor": 0.1,
+  "h0_mode": "carry",
+  "ramp": 60.0,
+  "p0_range": [
+   0.6,
+   0.8
+  ],
+  "p0_fixed": null,
+  "adaptive": false,
+  "red_levels": [
+   0.0,
+   0.5,
+   1.0
+  ],
+  "B_red": 90.0,
+  "dp_harden": 0.2,
+  "H_h_s": 1200.0,
+  "zeta_iso": 0.9,
+  "k_iso": 0.0003,
+  "k_rest": 0.008333333333333333,
+  "cost_harden": 1.0,
+  "cost_isolate_per_min": 0.125,
+  "cost_restore": 0.5,
+  "B_blue": 20.0,
+  "obs_model": "d2_refined",
+  "window_s": 60.0,
+  "c_on": 0.05,
+  "stage_edges": [
+   0.2,
+   0.5,
+   0.8
+  ],
+  "sigma_f_hz": 0.005,
+  "sigma_w": 0.02,
+  "weights": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "K": 60,
+  "H_h": 10
+ },
+ "groups": [
+  "LAA",
+  "GOV",
+  "PLC"
+ ],
+ "channels": [
+  "F_G",
+  "F_T",
+  "F_C",
+  "F_W",
+  "D_G",
+  "D_T",
+  "D_C",
+  "D_W",
+  "Rc_G",
+  "Rc_T",
+  "Rc_C",
+  "Rc_W",
+  "cost"
+ ],
+ "rng_streams": {
+  "train": 0,
+  "tune": 1,
+  "eval": 2,
+  "interv": 3,
+  "attr": 4
+ },
+ "observation_models": {
+  "none": null,
+  "d2_original": {
+   "recall": [
+    0.6887455490449176,
+    0.11007500108828161,
+    0.7751530961031465,
+    0.24379005773610887
+   ],
+   "fpr": 0.051571326098868366,
+   "source": "D2 r3_t2.json summary.original"
+  },
+  "d2_refined": {
+   "recall": [
+    0.8401526076664456,
+    0.5474111436986112,
+    0.7883600607347253,
+    0.44687027758823217
+   ],
+   "fpr": 0.017010753292941612,
+   "source": "D2 r3_t2.json summary.refined_all"
+  },
+  "perfect": {
+   "recall": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "fpr": 0.0,
+   "source": "idealised"
+  },
+  "d2_refined_drift": {
+   "recall": [
+    0.8401526076664456,
+    0.5474111436986112,
+    0.7883600607347253,
+    0.44687027758823217
+   ],
+   "fpr": 0.08993974890632139,
+   "source": "recalls: D2 r3_t2.json summary.refined_all; FPR: D2 r4_t2.json summary.refined_all.r4.r4_window (FPR-only drift, coordinator decision)"
+  }
+ },
+ "red": {
+  "development_reds": [
+   "S1",
+   "S2",
+   "S3",
+   "random",
+   "switcher"
+  ],
+  "learned_red_obs_dim": 21,
+  "learned_red_actions": 7,
+  "B_red": 90.0
+ },
+ "baselines": {
+  "B2_selected": {
+   "n_harden": 1,
+   "n_iso": 99,
+   "m_quiet": 99,
+   "policy": "B2(n_harden=1,n_iso=99,m_quiet=99)"
+  },
+  "B1_imputed_cost_rule": "sum_g mean_{a in g} int (p_a - p0_a) dt / (0.2 * 1200 s) * cost_harden"
+ },
+ "ppo": {
+  "hp": {
+   "gamma": 0.99,
+   "lam": 0.95,
+   "lr_pi": 0.001,
+   "lr_v": 0.001,
+   "clip": 0.2,
+   "epochs": 4,
+   "minibatches": 4,
+   "ent": 0.01,
+   "vcoef": 1.0,
+   "max_grad": 0.5,
+   "batch_episodes": 16,
+   "reward_scale": 10.0,
+   "noop_bias": 4.0
+  },
+  "network": "MLP 25-64-64-(3x4) policy; MLP 25-64-64-n_heads critic; tanh",
+  "training_episodes_final": 1600,
+  "training_episodes_development": 1600,
+  "training_episodes_note": "N = 1600 (coordinator decision 2026-12-12, ROUNDS R11/R12); development runs used 1600",
+  "training_reds": "uniform over development reds",
+  "tucker": {
+   "ranks": [
+    8,
+    8,
+    4,
+    6
+   ],
+   "refit_every_iterations": 5,
+   "mask": "structural M1"
+  }
+ },
+ "masks": {
+  "M1": "structural first-order mask (src/causal.structural_masks), seed-independent",
+  "learned": {
+   "tau_rel": 0.05,
+   "n_episodes": 200,
+   "window_epochs": 10,
+   "test": "randomisation test 1999 permutations, BH q = 0.05, then relevance filter",
+   "final_run": "re-run E3 interventions on each final seed (subset 0, first 200 episodes)"
+  },
+  "oracle": {
+   "tau_rel": 0.05,
+   "n_states": 50,
+   "final_run": "re-run the E3 oracle on each final seed"
+  },
+  "full_reachability": "all ones = P-dec (not run separately)"
+ },
+ "e5": {
+  "n_per_variant_seed": 70,
+  "gamma": 0.99,
+  "metrics": [
+   "spearman_rho",
+   "sign",
+   "top_channel"
+  ],
+  "kstep_final": {
+   "n_per_variant_seed": 100,
+   "horizons": [
+    5,
+    15
+   ],
+   "variants": "six original"
+  }
+ },
+ "e6": {
+  "blue_variant": "P-cm-M1",
+  "R": 2,
+  "N_RED": 768,
+  "N_BLUE": 320,
+  "N_EXPL": 1536,
+  "N_EXPL_development": 768
+ },
+ "r12": {
+  "preregistration": "results/ROUNDS.md, block R12-PREREG (sha256 in PROGRESS.md)",
+  "adoption": {
+   "threshold_B1_alarm_minus_0.02": -0.9799303626676429,
+   "P-cm-M1-ws_mean": -1.0948229676823484,
+   "rule1_reach_B1_alarm": false,
+   "P-cm-M1-ws_minus_P-cm-M1_per_seed": [
+    0.023248316847545247,
+    0.05559503782936148,
+    -0.009321983754563279
+   ],
+   "rule2_plus_0.05_3of3": false,
+   "ws_primary": false
+  },
+  "primary_rl_variants": [
+   "P-scalar",
+   "P-dec",
+   "P-cm-M1",
+   "P-cm-learned",
+   "P-cm-oracle",
+   "P-tucker"
+  ],
+  "secondary_rl_variants": [
+   "P-scalar-ws",
+   "P-dec-ws",
+   "P-cm-M1-ws",
+   "P-cm-learned-ws",
+   "P-cm-oracle-ws"
+  ],
+  "warm_start": {
+   "teacher": "projection of B1-alarm onto the blue action set = B2 (n_harden 1, n_iso 99, m_quiet 99)",
+   "bc_episodes": 160,
+   "bc_stream": "train",
+   "bc_episode_offset": 900000,
+   "bc": "cross-entropy, label smoothing 0.05, Adam 1e-3, 20 epochs, minibatch 512; critic 50 epochs",
+   "noop_bias": 0.0,
+   "ppo_episodes": 1600
+  },
+  "kstep_attribution": {
+   "horizons": [
+    5,
+    15
+   ],
+   "n_per_variant_seed": 100,
+   "informative": false
+  },
+  "final_run_estimate": {
+   "components_job_h": {
+    "E3 (interventions + oracle)": 1.58,
+    "E2 baselines (B0, B1, B1-imputed, B1-alarm, B2)": 0.3,
+    "E4 training (6 variants)": 5.25,
+    "R12 warm-start training (5 ws variants, incl. BC)": 4.39,
+    "E4 / R12 evaluations": 0.6,
+    "E5 one-epoch + K-step attribution": 1.3,
+    "E6 (exploiters 1536 episodes)": 7.59,
+    "E7 retraining (4 models) + evaluations": 5.38,
+    "E7 held-out condition (assumed: evaluation of the trained policies only)": 0.3
+   },
+   "total_job_h": 26.7,
+   "basis": "mean measured development wall times, 2 workers per job, scaled to 5 seeds"
+  },
+  "final_run_estimate_without_ws": {
+   "components_job_h": {
+    "E3 (interventions + oracle)": 1.58,
+    "E2 baselines (B0, B1, B1-imputed, B1-alarm, B2)": 0.3,
+    "E4 training (6 variants)": 5.25,
+    "E4 / R12 evaluations": 0.3,
+    "E5 one-epoch + K-step attribution": 0.96,
+    "E6 (exploiters 1536 episodes)": 7.59,
+    "E7 retraining (4 models) + evaluations": 5.38,
+    "E7 held-out condition (assumed: evaluation of the trained policies only)": 0.3
+   },
+   "total_job_h": 21.7,
+   "basis": "mean measured development wall times, 2 workers per job, scaled to 5 seeds"
+  }
+ },
+ "b1_comparators": {
+  "B1": "oracle-informed (true c_a), not observable; reference only",
+  "B1-alarm": "alpha driven by previous-epoch group alarms, managed groups only, imputed cost",
+  "B1-managed": "c-driven rule restricted to managed groups, imputed cost"
+ },
+ "e7": {
+  "models": [
+   "none",
+   "d2_original",
+   "d2_refined",
+   "perfect",
+   "d2_refined_drift"
+  ],
+  "note": "held-out observation condition sealed in _coordinator/D3_heldout_spec.md"
+ },
+ "evaluation": {
+  "episodes_per_red_seed": 20,
+  "stream": "eval",
+  "paired_common_random_numbers": true,
+  "final_statistics": "bootstrap 95% CI over seeds, k/5 counts, exact sign-flip p"
+ },
+ "final_protocol": [
+  "E3 on each final seed: interventional data (stream interv, 800 episodes) and oracle (50 states); learned mask from the first 200 episodes (W = 10, BH q = 0.05, relevance filter tau_rel 0.05), oracle mask relevance-filtered (tau_rel 0.05); M1 structural",
+  "E2 baselines B0 / B1 / B1-imputed / B1-alarm (all five observation models) / B1-managed / B2 (B2 thresholds fixed as above, not re-tuned); stream eval, 20 episodes per development red and seed",
+  "E4: the six original PPO variants, N = 1600 training episodes each (stream train), evaluation 20 episodes per development red (stream eval), paired with the baselines",
+  "E5: one-epoch attribution, 70 samples per variant and seed (stream attr); R12 K-step attribution, 100 samples per variant and seed (first 70 = E5 plan), H in {5, 15}; six original variants only",
+  "E6: blue P-cm-M1 (fixed; not re-selected), R = 2, N_RED = 768, N_BLUE = 320, exploiters N_EXPL = 1536",
+  "E7: P-cm-M1 retrained under none / d2_original / perfect / d2_refined_drift (d2_refined = the E4 run), evaluated under every model with B2 and B1-alarm; + the sealed held-out condition (evaluation only, no tuning or selection on it)",
+  "statistics over the 5 final seeds: paired seed-level differences, bootstrap 95% CI over seeds, k/5 counts, exact sign-flip p (descriptive with 5 seeds)",
+  "R12 warm-start variants are NOT run on the final seeds"
+ ],
+ "integrity": {
+  "d1_identical_to_baseline_0430": true,
+  "d1_n_files": 20,
+  "d1_identical_to_proposed_config": true,
+  "d2_calibration_identical_to_proposed_config": true,
+  "r12_prereg_sha256": "8321939fd159aa50b7e7022fa617cfed1b55d79ecdb0210c08e76a280578b83e",
+  "r12_prereg_unchanged": true,
+  "checked": "2026-12-12 12:33:26"
+ },
+ "sha256": {
+  "code": {
+   "experiments/e1_figures.py": "9ce16f2bc7833c3bccfeff3de2f88605c5843665279b737d9df6a35d66c124a8",
+   "experiments/e1_throughput.py": "982b6620e1edf03d303a9de51c9b5877195cadac8b4532d96952e87cd9530597",
+   "experiments/e1_verification.py": "bed0588b16c73f640afc2d0427a4717106de4b47ccd938e1347e7d5bcf042f6e",
+   "experiments/e2_action_calibration.py": "18749babd70deb5544e8ce6279b5dadff29452796c5a71966ef502f07636235c",
+   "experiments/e2_b1_alarm.py": "040274d70548a4d67702bf537deecbf54ddf9a7e78d2e26511021e3dd4a10f23",
+   "experiments/e2_b1_imputed.py": "15bf3a0400e18e69313b9ed9b31de7cf27e0196f17c52923550d4a58d61aacd6",
+   "experiments/e2_baselines.py": "f5cb29e373552b04998532b4816ec9ea040f521d6c786a44aa39f035747b4df1",
+   "experiments/e2_figures.py": "16aa449a6815f3e905745d74f6033608c0cc135b778b4eae4c83f15fe916805c",
+   "experiments/e3_causal_discovery.py": "3ef511500ff82071f7561f7137b3bbcce1bc50951259144502107396be16e1e2",
+   "experiments/e3_figures.py": "f45edb592a8dcab1d5b537c73dada28bf59895fb759ea9c4952e9d2a48845443",
+   "experiments/e4_figures.py": "9b6824ec8f721af03524f7f5f28456311c5be912e9a27d5dcbaa73bd8fe2643e",
+   "experiments/e4_learning.py": "1f31a01a8df0063a8c2b4cd6ae9c4741523b16be838181873c485adc617710e3",
+   "experiments/e5_attribution.py": "165489fc8bbfd7f74bdaae1e2bbc0a47f1ffdffe9b6ce8efd3027a5fcd24becc",
+   "experiments/e5_figures.py": "e6e861d57f9165a6540adebaa316a5e6fdcb2ca80f726691557d5b512968314f",
+   "experiments/e6_adversary.py": "0f1962101693c907b96501271b3c7d4e3340c6a9b3aefc425ca246d7b5c18c95",
+   "experiments/e6_figures.py": "c92e141d60b7c0b3f18ab88b16d48e4ac8ab00f336aed2a7842d0e7fc1bb8f6f",
+   "experiments/e7_detector.py": "1096013c8e20edd395ff39acc7e64edd1c415c91cb803f2036265f169e44dec5",
+   "experiments/e7_figures.py": "16041226578073c1463a89e122027b64fab1d02c476719ebd71975d363a6de19",
+   "experiments/freeze.py": "e9bfbe8d0d6500d38a5ef68165efb118431d60a6003610eab2dfe47030313136",
+   "experiments/orchestrate_e4.sh": "f94f5e7985c64c357b54995055c3f1cdaff45fe5d9636a460eca9c8af7985da9",
+   "experiments/r12_figures.py": "175c75b30b6c3905f7c7d3dbabb86366074bffd270fa92fff289e857953fa1ad",
+   "experiments/r12_kstep.py": "59b663f5ce5430135cff6350b212efc0c218dccb4358814573b4062d18eaafe9",
+   "experiments/r12_scheduler.py": "8119431a8e88181f9d691ce1907051b0c1a047ca72ae500391da72779a38904d",
+   "experiments/r12_warmstart.py": "1d5badf520e8e67a2ef38c900dbfe7525779c11dc422a84303578f6abb6c32f9",
+   "experiments/run_queue.sh": "cb2c1b8d635b5af4c700c21f10b617b8634227ea3a6274f7a7c05f58897724e0",
+   "experiments/scheduler.py": "0bc0a657575c71760ac3cbcbe57ca46cd14a49cbe5023cbdb1855fcd1ca4f4a7",
+   "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "src/agents.py": "1998b001f311993cc448286785f3a6a2fdedb78d77e5d8289b9b70c51adca8c7",
+   "src/baselines.py": "a2a386f73e1f2de26ad89db602693880568808cdd5dba6a523d49fc424ab366d",
+   "src/causal.py": "63cb42db20ffcc112b727630886ecf09159e50058443485b597ccc22854a11f2",
+   "src/common.py": "71a321d27300595afa3fd38e6005f27b5f83c206578441d994af17bd52234b02",
+   "src/config.py": "79ad735b5cb72422f0b79bcecd9f91e53555d1143c32c26a8e2036eac401e918",
+   "src/d1bridge.py": "4f3025d231cbfa3742dd12e97e584ddba031b96b058dbeadb2e59cec605339ec",
+   "src/env.py": "5bd83140e069667b66187f62b9008cbdd0aa9beb8112695b92e263fe4581c1b6",
+   "src/evaluation.py": "fdeb179bc87773ecae099f575583424283cc122cf9ca3cf8a65ab5795ca35aeb",
+   "src/observation.py": "16a2c1643661d00cd08cc3598128339dcb8e1a007f169e01d27489637b1dea14",
+   "src/plotting.py": "5e0b1d9dd0df48f894c6875dd9d5867a988d2d5594ac5c158ab93000068713b8",
+   "src/red.py": "3688303fe7381765b223584892979789d92e019647c12f9f7540f4ed1e40c1bb",
+   "src/twin.py": "a69c5ef3875c3a3d4d8b0eb3d2d0714d159a8fe26b76c75e6e1bb06cdb14484b"
+  },
+  "infrastructure": {
+   "../common/cpu_guard.py": "f3fb89a9c56a68a12ae0b1794f4ba615aa8e5c02374f7d4c43f2161e6fc4cc7b"
+  },
+  "d1": {
+   "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "src/common.py": "cd29611a8e07243dc2e087a67b8413bb007e81a551f11a65bb19087e7a17a574",
+   "src/grid.py": "521f41b24ca0dd6774042a8731e03e812d324a7c42445ab2ebcdbd5e4033c505",
+   "src/model.py": "0df9b20f9a1fae2cacd52bf753683246042b024c2d8ec1d8458b01cf18a58304",
+   "src/plotting.py": "c3bf0e44dafd6e68214e0137faafb2f0d7d17b9a5a2c83d0fb0134be0675d5b7",
+   "src/scenarios.py": "c0d611207fadb8ba7aa2e5b28d1ffd8bd8f63f1e59752362dfca195582ee4b0c",
+   "src/solvers.py": "8c1a889e46e880b9e340b5b889306983cb594b9e4a2455791bd88bb7d010af07",
+   "experiments/e1_figures.py": "7df58ef147b2dec09b905c04c967ccc9e82e5d8cb06e4e68776189f690343e39",
+   "experiments/e1_verification.py": "903e2d16f8938f6b205aa309e4cab02c2a7152dcd803d54674e67f733cee6e24",
+   "experiments/e2_figures.py": "6507558f6e66aa6eda24193d6d281db80a1f7bf1d1d859910658526e638d7fc1",
+   "experiments/e2_monotonicity.py": "4c6160988025adc689e940b117915ef404d94d4ab2f647f72f60b886a069970b",
+   "experiments/e3_case_study.py": "7c3ff75ac12ec23c1ec686de1f836bd8ae071e9eac8a788e9d1737b3442f9df1",
+   "experiments/e3_figures.py": "74fdf4edf1a17da3cbed2be5ebd6f77dc9edbaf419222300450985e129d71139",
+   "experiments/e4_figures.py": "f23155121428518eac6315f67021507c2a4d8b9c65615131d5cdb4ea57ff3298",
+   "experiments/e4_solver_efficiency.py": "b672c43d9c1c292c6cb6e4835885ff3b9642e60801b45bdb11745b9bc315a766",
+   "experiments/e5_scalability.py": "078a77e5e1907789a577e1987e746694bfe2d3151e40dda63724e773f683ad05",
+   "experiments/e5b_switching_rule.py": "5b84ed1c74b0886e156d853d069f75e648999cb79b436b6607002f20b1ab4f5d",
+   "experiments/e6_ensembles.py": "e305e3b7a7cde5ca5d0ce70bbee3d1e2cc7ca3a3ef53a2d5abaf211faa394348",
+   "experiments/e6_figures.py": "283d05b9f28dd74ae3c2644d1be3fd36325503dcb079c8be768482dd0489b68c",
+   "experiments/write_parameters.py": "09a04f62659d277348e308817ab1db5b1817e6d86acb5c6623780d98f53b2e8a"
+  },
+  "d2": {
+   "r3_t2.json": "97f9323111e22552c4ae0b16887bebbad46eb8819448337707d5968dbe5e5952",
+   "r4_t2.json": "b898ebd7a514ee304ee32aca798d626dcc1bc33bd6f69f196f7e78227230a69f"
+  },
+  "e3_dev_outputs": {
+   "e3_seed0.json": "c87aaffc9e7714d473a7af8dbb93917bb559fe2220bb54b9dbd151120d5e3b7d",
+   "e3_seed1.json": "86bbba93509ed90253ccc10b2f1924419cf27c06dbd1eeaad3b6290eb83d01da",
+   "e3_seed2.json": "fd81323ab1a0516dc1e1dc25da63fd0f0f9455433d746204b8669c1aae4dd5c3"
+  }
+ }
+}

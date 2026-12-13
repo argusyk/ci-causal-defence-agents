@@ -1,0 +1,21 @@
+[e4_runs P-cm-M1 s1] it 5 ep 80: ret -1.613 L 1.348 cost 5.3 H/I/R 3.5/2.2/2.5 ent 0.19 kl 0.0018 t 6.4s
+[e4_runs P-cm-M1 s1] it 10 ep 160: ret -1.478 L 1.337 cost 2.8 H/I/R 1.5/1.7/1.8 ent 0.12 kl 0.0012 t 5.8s
+[e4_runs P-cm-M1 s1] it 15 ep 240: ret -1.243 L 1.085 cost 3.2 H/I/R 2.4/1.9/0.6 ent 0.13 kl 0.0009 t 6.1s
+[e4_runs P-cm-M1 s1] it 20 ep 320: ret -1.180 L 1.084 cost 1.9 H/I/R 1.5/0.9/0.4 ent 0.08 kl 0.0003 t 4.4s
+[e4_runs P-cm-M1 s1] it 25 ep 400: ret -1.179 L 0.940 cost 4.8 H/I/R 4.1/1.4/0.6 ent 0.11 kl 0.0011 t 6.6s
+[e4_runs P-cm-M1 s1] it 30 ep 480: ret -1.330 L 1.161 cost 3.4 H/I/R 2.8/1.2/0.6 ent 0.11 kl 0.0003 t 5.6s
+[e4_runs P-cm-M1 s1] it 35 ep 560: ret -1.057 L 0.885 cost 3.4 H/I/R 2.9/1.4/0.3 ent 0.10 kl 0.0003 t 5.6s
+[e4_runs P-cm-M1 s1] it 40 ep 640: ret -1.061 L 0.889 cost 3.4 H/I/R 2.4/1.8/1.1 ent 0.11 kl 0.0011 t 5.4s
+[e4_runs P-cm-M1 s1] it 45 ep 720: ret -1.119 L 0.914 cost 4.1 H/I/R 3.4/0.7/1.1 ent 0.10 kl 0.0008 t 6.6s
+[e4_runs P-cm-M1 s1] it 50 ep 800: ret -1.008 L 0.865 cost 2.9 H/I/R 2.4/0.6/0.6 ent 0.07 kl 0.0002 t 6.0s
+[e4_runs P-cm-M1 s1] it 55 ep 880: ret -1.351 L 1.255 cost 1.9 H/I/R 1.6/0.7/0.4 ent 0.05 kl -0.0003 t 4.6s
+[e4_runs P-cm-M1 s1] it 60 ep 960: ret -1.114 L 0.991 cost 2.5 H/I/R 2.0/0.9/0.5 ent 0.07 kl 0.0004 t 5.2s
+[e4_runs P-cm-M1 s1] it 65 ep 1040: ret -1.182 L 1.030 cost 3.0 H/I/R 2.7/0.9/0.2 ent 0.07 kl 0.0005 t 5.8s
+[e4_runs P-cm-M1 s1] it 70 ep 1120: ret -0.997 L 0.840 cost 3.2 H/I/R 2.9/0.5/0.2 ent 0.06 kl 0.0006 t 4.4s
+[e4_runs P-cm-M1 s1] it 75 ep 1200: ret -1.174 L 1.039 cost 2.7 H/I/R 2.5/0.4/0.2 ent 0.06 kl 0.0003 t 5.1s
+[e4_runs P-cm-M1 s1] it 80 ep 1280: ret -0.916 L 0.741 cost 3.5 H/I/R 3.3/0.4/0.2 ent 0.05 kl 0.0015 t 4.6s
+[e4_runs P-cm-M1 s1] it 85 ep 1360: ret -1.253 L 1.092 cost 3.2 H/I/R 2.9/0.6/0.2 ent 0.06 kl 0.0003 t 5.0s
+[e4_runs P-cm-M1 s1] it 90 ep 1440: ret -1.008 L 0.904 cost 2.1 H/I/R 1.9/0.3/0.1 ent 0.03 kl 0.0004 t 3.8s
+[e4_runs P-cm-M1 s1] it 95 ep 1520: ret -1.065 L 0.947 cost 2.3 H/I/R 2.1/0.6/0.1 ent 0.04 kl 0.0009 t 4.8s
+[e4_runs P-cm-M1 s1] it 100 ep 1600: ret -1.060 L 0.937 cost 2.5 H/I/R 2.3/0.6/0.0 ent 0.04 kl 0.0010 t 5.8s
+done P-cm-M1 seed 1: 541 s

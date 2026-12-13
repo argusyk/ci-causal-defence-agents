@@ -1,0 +1,123 @@
+POST HOC relevance masks:
+     tau    n  edges_Mrel  edges_Mhat  edges_Mhat_rel  shd_Mhat_vs_Mrel  shd_Mhat_rel_vs_Mrel  shd_Mhat_rel_vs_M1
+0   0.01   50        22.2       15.92           15.92              8.72                  8.72                6.68
+1   0.01  100        22.2       18.02           18.02              8.02                  8.02                5.92
+2   0.01  200        22.2       20.20           20.20              7.20                  7.20                6.90
+3   0.01  400        22.2       22.50           22.20              7.30                  7.00                6.60
+4   0.01  800        22.2       25.60           24.40              7.40                  6.60                8.20
+5   0.02   50        19.4       15.92           15.75              6.58                  6.55                6.85
+6   0.02  100        19.4       18.02           17.45              6.22                  6.10                6.40
+7   0.02  200        19.4       20.20           19.05              6.40                  5.65                6.85
+8   0.02  400        19.4       22.50           20.20              7.30                  5.60                6.60
+9   0.02  800        19.4       25.60           20.80              9.40                  5.40                6.60
+10  0.05   50        15.2       15.92           13.38              6.48                  4.18                8.62
+11  0.05  100        15.2       18.02           13.95              7.52                  4.10                8.10
+12  0.05  200        15.2       20.20           14.15              8.90                  3.65                8.45
+13  0.05  400        15.2       22.50           15.00             10.10                  3.60                7.80
+14  0.05  800        15.2       25.60           15.20             12.40                  3.20                7.80
+15  0.10   50        12.2       15.92           12.82              4.53                  1.48                8.82
+16  0.10  100        12.2       18.02           13.40              5.92                  1.30                8.15
+17  0.10  200        12.2       20.20           13.45              8.00                  1.25                8.45
+18  0.10  400        12.2       22.50           13.30             10.30                  1.10                8.30
+19  0.10  800        12.2       25.60           13.00             13.40                  0.80                8.00
+figure ok: fig_e4
+figure ok: fig_e4_paired
+figure ok: fig_e5
+figure ok: fig_e6
+figure ok: fig_e7
+figure ok: fig_heldout
+figure ok: fig_curves
+{
+ "ppo_ranking": [
+  {
+   "rank": 1,
+   "variant": "P-cm-oracle",
+   "ret_mean": -1.1496817083776687,
+   "ret_ci_lo": -1.2072700169210662,
+   "ret_ci_hi": -1.093051118903267
+  },
+  {
+   "rank": 2,
+   "variant": "P-cm-M1",
+   "ret_mean": -1.1511467443773493,
+   "ret_ci_lo": -1.2192849667977192,
+   "ret_ci_hi": -1.086986644777242
+  },
+  {
+   "rank": 3,
+   "variant": "P-cm-learned",
+   "ret_mean": -1.157743837422996,
+   "ret_ci_lo": -1.225576421302676,
+   "ret_ci_hi": -1.091565697679536
+  },
+  {
+   "rank": 4,
+   "variant": "P-tucker",
+   "ret_mean": -1.1699800751627625,
+   "ret_ci_lo": -1.2326469310702979,
+   "ret_ci_hi": -1.114050576030883
+  },
+  {
+   "rank": 5,
+   "variant": "P-scalar",
+   "ret_mean": -1.196568347377465,
+   "ret_ci_lo": -1.237741910477292,
+   "ret_ci_hi": -1.1588131943201372
+  },
+  {
+   "rank": 6,
+   "variant": "P-dec",
+   "ret_mean": -1.1995396602939175,
+   "ret_ci_lo": -1.2571808905533437,
+   "ret_ci_hi": -1.1389910758953203
+  }
+ ],
+ "compute": {
+  "job_h_total": 21.907555555555554,
+  "job_h_by_kind": {
+   "e3": 1.631,
+   "e4": 5.771,
+   "e6": 6.519,
+   "e2": 0.434,
+   "e7": 3.291,
+   "e4eval": 0.327,
+   "hoa": 1.638,
+   "e7eval": 0.665,
+   "hob": 0.795,
+   "e5": 0.351,
+   "kstep": 0.486
+  },
+  "n_jobs_finished": 102,
+  "n_jobs_started": 105,
+  "job_h_note": "sum of elapsed_s over CPU-guard 'end' events (includes short failed attempts; partial runs killed by the PC reboot have no 'end' event and are not counted; they resumed from checkpoints, see results/final/resume_events.jsonl)",
+  "started_without_end": [
+   "d3_final_e7_d2_refined_drift_s4",
+   "d3_final_e7_none_s5",
+   "d3_final_e7_perfect_s4"
+  ],
+  "wall_clock": {
+   "first_log_line": "2026-12-12 12:50:51",
+   "last_log_line": "2026-12-12 21:21:57",
+   "wall_h": 8.52,
+   "log_silences_over_30min": [
+    {
+     "next_line": "2026-12-12 14:52:18",
+     "previous_line": "2026-12-12 13:42:52",
+     "h": 1.16
+    },
+    {
+     "next_line": "2026-12-12 15:26:32",
+     "previous_line": "2026-12-12 14:55:31",
+     "h": 0.52
+    },
+    {
+     "next_line": "2026-12-12 19:06:50",
+     "previous_line": "2026-12-12 18:09:51",
+     "h": 0.95
+    }
+   ],
+   "silence_note": "a silence is either long jobs running (no log line) or an interruption; the PC reboot was 18:14-18:30 (scheduler restarted 19:06:50)"
+  }
+ },
+ "frozen_changed": []
+}

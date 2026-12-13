@@ -1,0 +1,10 @@
+{
+ "blue_variant": "P-cm-M1",
+ "selected_by": "highest seed-mean evaluation return of the six PPO variants (E4)",
+ "n_train_episodes": 1600,
+ "R": 2,
+ "N_RED": 768,
+ "N_BLUE": 320,
+ "N_EXPL": 768,
+ "note": "attempt 2 (attempt 1: N_RED = 256, exploiters 256, in results/e6_attempt1/; ROUNDS R9)"
+}

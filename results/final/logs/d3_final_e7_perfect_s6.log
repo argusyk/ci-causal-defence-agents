@@ -1,0 +1,24 @@
+
+===== 2026-12-12 19:31:10 launch d3_final_e7_perfect_s6
+19:31:15 final_run e7 perfect 6 -> <local path>\D3_causal_rl\results\final
+[e7 perfect P-cm-M1 s6] it 5 ep 80: ret -1.547 L 1.323 cost 4.5 H/I/R 2.6/2.8/2.4 ent 0.23 kl 0.0012 t 7.0s
+[e7 perfect P-cm-M1 s6] it 10 ep 160: ret -1.362 L 1.198 cost 3.3 H/I/R 2.2/1.5/1.4 ent 0.17 kl -0.0001 t 5.8s
+[e7 perfect P-cm-M1 s6] it 15 ep 240: ret -1.301 L 1.114 cost 3.7 H/I/R 2.5/1.6/1.7 ent 0.16 kl -0.0000 t 5.1s
+[e7 perfect P-cm-M1 s6] it 20 ep 320: ret -1.339 L 1.229 cost 2.2 H/I/R 1.2/1.8/1.0 ent 0.12 kl 0.0009 t 5.9s
+[e7 perfect P-cm-M1 s6] it 25 ep 400: ret -1.211 L 1.085 cost 2.5 H/I/R 1.8/1.8/0.5 ent 0.11 kl 0.0015 t 4.8s
+[e7 perfect P-cm-M1 s6] it 30 ep 480: ret -1.112 L 0.961 cost 3.0 H/I/R 1.9/1.8/1.4 ent 0.11 kl 0.0008 t 5.7s
+[e7 perfect P-cm-M1 s6] it 35 ep 560: ret -1.273 L 1.133 cost 2.8 H/I/R 2.2/1.1/0.7 ent 0.10 kl 0.0003 t 5.0s
+[e7 perfect P-cm-M1 s6] it 40 ep 640: ret -1.226 L 1.023 cost 4.1 H/I/R 3.2/1.6/0.9 ent 0.10 kl 0.0005 t 6.4s
+[e7 perfect P-cm-M1 s6] it 45 ep 720: ret -1.033 L 0.919 cost 2.3 H/I/R 1.8/1.5/0.3 ent 0.07 kl 0.0000 t 5.0s
+[e7 perfect P-cm-M1 s6] it 50 ep 800: ret -1.061 L 0.833 cost 4.5 H/I/R 3.4/1.9/1.2 ent 0.09 kl 0.0016 t 5.8s
+[e7 perfect P-cm-M1 s6] it 55 ep 880: ret -1.117 L 0.964 cost 3.1 H/I/R 2.6/0.8/0.5 ent 0.08 kl 0.0021 t 5.0s
+[e7 perfect P-cm-M1 s6] it 60 ep 960: ret -0.921 L 0.768 cost 3.1 H/I/R 2.6/1.1/0.4 ent 0.05 kl 0.0019 t 4.7s
+[e7 perfect P-cm-M1 s6] it 65 ep 1040: ret -0.784 L 0.693 cost 1.8 H/I/R 1.6/0.3/0.4 ent 0.04 kl 0.0011 t 4.3s
+[e7 perfect P-cm-M1 s6] it 70 ep 1120: ret -0.868 L 0.717 cost 3.0 H/I/R 2.8/0.3/0.2 ent 0.04 kl -0.0000 t 4.4s
+[e7 perfect P-cm-M1 s6] it 75 ep 1200: ret -0.857 L 0.709 cost 3.0 H/I/R 2.9/0.2/0.1 ent 0.04 kl 0.0009 t 4.8s
+[e7 perfect P-cm-M1 s6] it 80 ep 1280: ret -0.796 L 0.653 cost 2.8 H/I/R 2.8/0.0/0.2 ent 0.02 kl 0.0022 t 4.4s
+[e7 perfect P-cm-M1 s6] it 85 ep 1360: ret -0.991 L 0.869 cost 2.4 H/I/R 2.3/0.2/0.1 ent 0.03 kl 0.0001 t 4.8s
+[e7 perfect P-cm-M1 s6] it 90 ep 1440: ret -0.968 L 0.811 cost 3.1 H/I/R 3.1/0.1/0.1 ent 0.03 kl 0.0004 t 4.4s
+[e7 perfect P-cm-M1 s6] it 95 ep 1520: ret -0.965 L 0.734 cost 4.6 H/I/R 4.4/0.2/0.2 ent 0.04 kl 0.0015 t 5.1s
+[e7 perfect P-cm-M1 s6] it 100 ep 1600: ret -0.992 L 0.825 cost 3.3 H/I/R 3.3/0.0/0.1 ent 0.04 kl 0.0011 t 5.3s
+19:40:05 done e7 perfect 6

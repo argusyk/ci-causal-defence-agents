@@ -1,0 +1,25 @@
+{
+ "recorded": "2026-12-12 04:30:24",
+ "sha256": {
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/common.py": "cd29611a8e07243dc2e087a67b8413bb007e81a551f11a65bb19087e7a17a574",
+  "src/grid.py": "521f41b24ca0dd6774042a8731e03e812d324a7c42445ab2ebcdbd5e4033c505",
+  "src/model.py": "0df9b20f9a1fae2cacd52bf753683246042b024c2d8ec1d8458b01cf18a58304",
+  "src/plotting.py": "c3bf0e44dafd6e68214e0137faafb2f0d7d17b9a5a2c83d0fb0134be0675d5b7",
+  "src/scenarios.py": "c0d611207fadb8ba7aa2e5b28d1ffd8bd8f63f1e59752362dfca195582ee4b0c",
+  "src/solvers.py": "8c1a889e46e880b9e340b5b889306983cb594b9e4a2455791bd88bb7d010af07",
+  "experiments/e1_figures.py": "7df58ef147b2dec09b905c04c967ccc9e82e5d8cb06e4e68776189f690343e39",
+  "experiments/e1_verification.py": "903e2d16f8938f6b205aa309e4cab02c2a7152dcd803d54674e67f733cee6e24",
+  "experiments/e2_figures.py": "6507558f6e66aa6eda24193d6d281db80a1f7bf1d1d859910658526e638d7fc1",
+  "experiments/e2_monotonicity.py": "4c6160988025adc689e940b117915ef404d94d4ab2f647f72f60b886a069970b",
+  "experiments/e3_case_study.py": "7c3ff75ac12ec23c1ec686de1f836bd8ae071e9eac8a788e9d1737b3442f9df1",
+  "experiments/e3_figures.py": "74fdf4edf1a17da3cbed2be5ebd6f77dc9edbaf419222300450985e129d71139",
+  "experiments/e4_figures.py": "f23155121428518eac6315f67021507c2a4d8b9c65615131d5cdb4ea57ff3298",
+  "experiments/e4_solver_efficiency.py": "b672c43d9c1c292c6cb6e4835885ff3b9642e60801b45bdb11745b9bc315a766",
+  "experiments/e5_scalability.py": "078a77e5e1907789a577e1987e746694bfe2d3151e40dda63724e773f683ad05",
+  "experiments/e5b_switching_rule.py": "5b84ed1c74b0886e156d853d069f75e648999cb79b436b6607002f20b1ab4f5d",
+  "experiments/e6_ensembles.py": "e305e3b7a7cde5ca5d0ce70bbee3d1e2cc7ca3a3ef53a2d5abaf211faa394348",
+  "experiments/e6_figures.py": "283d05b9f28dd74ae3c2644d1be3fd36325503dcb079c8be768482dd0489b68c",
+  "experiments/write_parameters.py": "09a04f62659d277348e308817ab1db5b1817e6d86acb5c6623780d98f53b2e8a"
+ }
+}

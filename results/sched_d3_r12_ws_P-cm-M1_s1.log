@@ -1,0 +1,22 @@
+[P-cm-M1-ws s1] warm start: acc [0.979 0.976 0.982] harden recall 0.709 critic R2 0.692
+[r12 ws P-cm-M1 s1] it 5 ep 80: ret -1.478 L 0.905 cost 11.5 H/I/R 10.3/1.6/1.5 ent 0.21 kl 0.0018 t 6.8s
+[r12 ws P-cm-M1 s1] it 10 ep 160: ret -1.279 L 0.725 cost 11.1 H/I/R 10.1/1.0/1.5 ent 0.15 kl 0.0039 t 7.0s
+[r12 ws P-cm-M1 s1] it 15 ep 240: ret -1.143 L 0.789 cost 7.1 H/I/R 6.7/0.2/0.6 ent 0.10 kl 0.0014 t 6.7s
+[r12 ws P-cm-M1 s1] it 20 ep 320: ret -1.111 L 0.933 cost 3.6 H/I/R 3.4/0.1/0.2 ent 0.06 kl 0.0005 t 5.4s
+[r12 ws P-cm-M1 s1] it 25 ep 400: ret -1.017 L 0.745 cost 5.5 H/I/R 5.3/0.3/0.1 ent 0.07 kl -0.0006 t 7.5s
+[r12 ws P-cm-M1 s1] it 30 ep 480: ret -1.263 L 1.013 cost 5.0 H/I/R 4.8/0.2/0.4 ent 0.07 kl 0.0008 t 5.8s
+[r12 ws P-cm-M1 s1] it 35 ep 560: ret -0.970 L 0.737 cost 4.7 H/I/R 4.6/0.1/0.2 ent 0.07 kl 0.0015 t 6.6s
+[r12 ws P-cm-M1 s1] it 40 ep 640: ret -0.936 L 0.723 cost 4.3 H/I/R 4.1/0.3/0.2 ent 0.05 kl 0.0010 t 5.4s
+[r12 ws P-cm-M1 s1] it 45 ep 720: ret -1.039 L 0.792 cost 4.9 H/I/R 4.8/0.1/0.2 ent 0.06 kl 0.0001 t 8.4s
+[r12 ws P-cm-M1 s1] it 50 ep 800: ret -0.888 L 0.676 cost 4.2 H/I/R 4.1/0.2/0.2 ent 0.05 kl 0.0007 t 6.4s
+[r12 ws P-cm-M1 s1] it 55 ep 880: ret -1.251 L 1.134 cost 2.3 H/I/R 2.3/0.0/0.1 ent 0.03 kl -0.0004 t 5.3s
+[r12 ws P-cm-M1 s1] it 60 ep 960: ret -1.021 L 0.881 cost 2.8 H/I/R 2.6/0.2/0.2 ent 0.04 kl 0.0012 t 5.2s
+[r12 ws P-cm-M1 s1] it 65 ep 1040: ret -1.129 L 0.983 cost 2.9 H/I/R 2.9/0.1/0.1 ent 0.04 kl -0.0007 t 6.0s
+[r12 ws P-cm-M1 s1] it 70 ep 1120: ret -0.917 L 0.781 cost 2.7 H/I/R 2.6/0.0/0.2 ent 0.03 kl 0.0007 t 5.0s
+[r12 ws P-cm-M1 s1] it 75 ep 1200: ret -1.095 L 0.910 cost 3.7 H/I/R 3.6/0.1/0.1 ent 0.04 kl 0.0029 t 5.9s
+[r12 ws P-cm-M1 s1] it 80 ep 1280: ret -0.801 L 0.647 cost 3.1 H/I/R 3.0/0.2/0.1 ent 0.03 kl 0.0026 t 4.6s
+[r12 ws P-cm-M1 s1] it 85 ep 1360: ret -1.187 L 0.946 cost 4.8 H/I/R 4.7/0.3/0.1 ent 0.05 kl 0.0006 t 4.9s
+[r12 ws P-cm-M1 s1] it 90 ep 1440: ret -0.930 L 0.776 cost 3.1 H/I/R 2.9/0.2/0.2 ent 0.04 kl 0.0003 t 4.2s
+[r12 ws P-cm-M1 s1] it 95 ep 1520: ret -1.078 L 0.872 cost 4.1 H/I/R 3.9/0.2/0.4 ent 0.05 kl 0.0020 t 4.5s
+[r12 ws P-cm-M1 s1] it 100 ep 1600: ret -1.009 L 0.805 cost 4.1 H/I/R 3.9/0.1/0.2 ent 0.04 kl 0.0006 t 5.9s
+done P-cm-M1-ws seed 1: 590 s

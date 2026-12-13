@@ -1,0 +1,11 @@
+[e4_pilot_hp2 P-scalar s0] it 5 ep 80: ret -2.050 L 1.055 cost 19.9 H/I/R 14.6/15.4/12.5 ent 0.79 kl 0.0010 t 9.0s
+[e4_pilot_hp2 P-scalar s0] it 10 ep 160: ret -2.115 L 1.188 cost 18.5 H/I/R 10.3/11.4/12.1 ent 0.68 kl 0.0008 t 8.7s
+[e4_pilot_hp2 P-scalar s0] it 15 ep 240: ret -2.036 L 1.180 cost 17.1 H/I/R 10.1/8.4/12.2 ent 0.61 kl 0.0019 t 9.4s
+[e4_pilot_hp2 P-scalar s0] it 20 ep 320: ret -1.816 L 1.037 cost 15.6 H/I/R 9.3/6.6/10.1 ent 0.50 kl 0.0024 t 8.3s
+[e4_pilot_hp2 P-scalar s0] it 25 ep 400: ret -1.438 L 1.037 cost 8.0 H/I/R 4.2/4.0/5.7 ent 0.35 kl 0.0001 t 6.7s
+[e4_pilot_hp2 P-scalar s0] it 30 ep 480: ret -1.392 L 0.921 cost 9.4 H/I/R 5.3/9.2/3.6 ent 0.34 kl 0.0013 t 9.4s
+[e4_pilot_hp2 P-scalar s0] it 35 ep 560: ret -1.350 L 0.997 cost 7.1 H/I/R 5.0/2.9/2.7 ent 0.23 kl 0.0004 t 5.2s
+[e4_pilot_hp2 P-scalar s0] it 40 ep 640: ret -1.386 L 0.987 cost 8.0 H/I/R 5.4/4.7/2.8 ent 0.22 kl 0.0020 t 8.8s
+[e4_pilot_hp2 P-scalar s0] it 45 ep 720: ret -1.351 L 0.965 cost 7.7 H/I/R 4.8/6.2/2.8 ent 0.23 kl 0.0015 t 8.5s
+[e4_pilot_hp2 P-scalar s0] it 50 ep 800: ret -1.278 L 0.879 cost 8.0 H/I/R 4.8/8.8/1.9 ent 0.23 kl 0.0012 t 8.7s
+[e4_pilot_hp2 P-scalar s0] it 55 ep 880: ret -1.448 L 1.013 cost 8.7 H/I/R 6.4/6.2/1.5 ent 0.22 kl 0.0006 t 9.8s

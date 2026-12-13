@@ -1,0 +1,33 @@
+[e6 r1 red s1] ep 80: red ret 0.446 blue L 1.225 effort 70 ent 1.87
+[e6 r1 red s1] ep 160: red ret 0.441 blue L 1.045 effort 54 ent 1.72
+[e6 r1 red s1] ep 240: red ret 0.367 blue L 0.736 effort 33 ent 1.39
+[e6 r1 co P-cm-M1 s1] it 5 ep 80: ret -0.873 L 0.764 cost 2.2 H/I/R 1.9/0.4/0.3 ent 0.03 kl 0.0008 t 6.4s
+[e6 r1 co P-cm-M1 s1] it 10 ep 160: ret -0.946 L 0.831 cost 2.3 H/I/R 2.2/0.4/0.1 ent 0.04 kl 0.0003 t 7.0s
+[e6 r1 co P-cm-M1 s1] it 15 ep 240: ret -0.986 L 0.851 cost 2.7 H/I/R 2.5/0.4/0.2 ent 0.04 kl 0.0008 t 7.0s
+[e6 r1 co P-cm-M1 s1] it 20 ep 320: ret -0.884 L 0.775 cost 2.2 H/I/R 2.1/0.1/0.1 ent 0.02 kl 0.0001 t 6.2s
+[e6 r2 red s1] ep 80: red ret 0.358 blue L 0.636 effort 25 ent 0.94
+[e6 r2 red s1] ep 160: red ret 0.443 blue L 0.748 effort 27 ent 0.97
+[e6 r2 red s1] ep 240: red ret 0.504 blue L 0.841 effort 30 ent 0.90
+[e6 r2 co P-cm-M1 s1] it 25 ep 400: ret -0.874 L 0.822 cost 1.0 H/I/R 1.0/0.1/0.0 ent 0.01 kl 0.0009 t 7.0s
+[e6 r2 co P-cm-M1 s1] it 30 ep 480: ret -1.028 L 0.923 cost 2.1 H/I/R 1.9/0.2/0.2 ent 0.03 kl 0.0009 t 7.0s
+[e6 r2 co P-cm-M1 s1] it 35 ep 560: ret -0.900 L 0.838 cost 1.2 H/I/R 1.2/0.1/0.1 ent 0.02 kl 0.0006 t 6.7s
+[e6 r2 co P-cm-M1 s1] it 40 ep 640: ret -0.969 L 0.841 cost 2.6 H/I/R 2.3/0.6/0.2 ent 0.04 kl 0.0010 t 7.4s
+[e6 ctrl P-cm-M1 s1] it 5 ep 80: ret -0.957 L 0.811 cost 2.9 H/I/R 2.6/1.0/0.2 ent 0.06 kl 0.0004 t 5.0s
+[e6 ctrl P-cm-M1 s1] it 10 ep 160: ret -0.884 L 0.743 cost 2.8 H/I/R 2.4/1.1/0.2 ent 0.06 kl 0.0010 t 5.1s
+[e6 ctrl P-cm-M1 s1] it 15 ep 240: ret -0.900 L 0.713 cost 3.7 H/I/R 3.4/0.9/0.2 ent 0.06 kl 0.0018 t 5.4s
+[e6 ctrl P-cm-M1 s1] it 20 ep 320: ret -1.001 L 0.805 cost 3.9 H/I/R 3.1/1.4/0.9 ent 0.07 kl -0.0001 t 5.1s
+[e6 ctrl P-cm-M1 s1] it 25 ep 400: ret -0.755 L 0.616 cost 2.8 H/I/R 2.2/1.4/0.5 ent 0.05 kl 0.0009 t 4.9s
+[e6 ctrl P-cm-M1 s1] it 30 ep 480: ret -1.175 L 1.026 cost 3.0 H/I/R 2.7/0.4/0.4 ent 0.06 kl 0.0014 t 4.6s
+[e6 ctrl P-cm-M1 s1] it 35 ep 560: ret -1.006 L 0.808 cost 4.0 H/I/R 3.2/2.3/0.4 ent 0.07 kl 0.0005 t 6.1s
+[e6 ctrl P-cm-M1 s1] it 40 ep 640: ret -1.018 L 0.874 cost 2.9 H/I/R 2.2/2.1/0.3 ent 0.05 kl 0.0008 t 6.4s
+[e6 exploit-ctrl red s1] ep 80: red ret 0.448 blue L 1.157 effort 64 ent 1.86
+[e6 exploit-ctrl red s1] ep 160: red ret 0.375 blue L 0.947 effort 51 ent 1.72
+[e6 exploit-ctrl red s1] ep 240: red ret 0.335 blue L 0.766 effort 39 ent 1.33
+[e6 exploit-co red s1] ep 80: red ret 0.517 blue L 1.269 effort 68 ent 1.87
+[e6 exploit-co red s1] ep 160: red ret 0.513 blue L 1.173 effort 59 ent 1.65
+[e6 exploit-co red s1] ep 240: red ret 0.481 blue L 1.057 effort 52 ent 1.51
+red           S1     S2     S3  exploiter_E4  exploiter_co  exploiter_ctrl  learned_final  random  switcher
+variant                                                                                                    
+blue_E4   -0.627 -0.645 -1.340        -0.865        -1.091          -0.819         -0.981  -1.015    -1.584
+blue_co   -0.705 -0.648 -1.281        -0.833        -1.162          -0.797         -0.955  -1.029    -1.591
+blue_ctrl -0.604 -0.670 -1.386        -0.914        -1.110          -0.879         -1.050  -1.019    -1.534

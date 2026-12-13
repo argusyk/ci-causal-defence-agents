@@ -1,0 +1,21 @@
+{
+ "posthoc_critic_fits": {
+  "P-scalar_seed3": {
+   "posthoc_critic_R2_train": 0.6938728392124176
+  },
+  "P-scalar_seed4": {
+   "posthoc_critic_R2_train": 0.6985210180282593
+  },
+  "P-scalar_seed5": {
+   "posthoc_critic_R2_train": 0.7201946973800659
+  },
+  "P-scalar_seed6": {
+   "posthoc_critic_R2_train": 0.7205817401409149
+  },
+  "P-scalar_seed7": {
+   "posthoc_critic_R2_train": 0.7117663025856018
+  }
+ },
+ "t_sim_s": 428.45864139999867,
+ "wall_s": 460.60221099999944
+}

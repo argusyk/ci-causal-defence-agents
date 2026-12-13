@@ -1,0 +1,15 @@
+{
+ "posthoc_critic_fits": {
+  "P-scalar_seed0": {
+   "posthoc_critic_R2_train": 0.6969032883644104
+  },
+  "P-scalar_seed1": {
+   "posthoc_critic_R2_train": 0.7165538966655731
+  },
+  "P-scalar_seed2": {
+   "posthoc_critic_R2_train": 0.7297499477863312
+  }
+ },
+ "t_sim_s": 235.64201830000093,
+ "wall_s": 253.92943809999997
+}

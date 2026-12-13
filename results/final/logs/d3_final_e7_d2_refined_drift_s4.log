@@ -1,0 +1,28 @@
+
+===== 2026-12-12 18:09:24 launch d3_final_e7_d2_refined_drift_s4
+18:09:28 final_run e7 d2_refined_drift 4 -> <local path>\D3_causal_rl\results\final
+[e7 d2_refined_drift P-cm-M1 s4] it 5 ep 80: ret -1.423 L 1.216 cost 4.1 H/I/R 1.9/3.9/2.4 ent 0.22 kl 0.0016 t 6.4s
+[e7 d2_refined_drift P-cm-M1 s4] it 10 ep 160: ret -1.726 L 1.542 cost 3.7 H/I/R 1.6/3.8/2.3 ent 0.19 kl 0.0014 t 5.5s
+[e7 d2_refined_drift P-cm-M1 s4] it 15 ep 240: ret -1.612 L 1.444 cost 3.4 H/I/R 1.5/2.9/2.2 ent 0.18 kl -0.0001 t 7.6s
+[e7 d2_refined_drift P-cm-M1 s4] it 20 ep 320: ret -1.457 L 1.268 cost 3.8 H/I/R 2.4/4.0/0.8 ent 0.21 kl 0.0007 t 6.4s
+[e7 d2_refined_drift P-cm-M1 s4] it 25 ep 400: ret -1.301 L 1.032 cost 5.4 H/I/R 3.1/5.0/2.0 ent 0.24 kl 0.0014 t 7.5s
+[e7 d2_refined_drift P-cm-M1 s4] it 30 ep 480: ret -1.404 L 1.141 cost 5.2 H/I/R 2.9/4.2/2.6 ent 0.20 kl 0.0006 t 6.4s
+[e7 d2_refined_drift P-cm-M1 s4] it 35 ep 560: ret -1.316 L 1.017 cost 6.0 H/I/R 3.9/4.8/1.8 ent 0.19 kl 0.0003 t 6.6s
+[e7 d2_refined_drift P-cm-M1 s4] it 40 ep 640: ret -1.306 L 1.082 cost 4.5 H/I/R 2.4/6.8/0.8 ent 0.22 kl 0.0020 t 9.1s
+
+===== 2026-12-12 19:06:57 launch d3_final_e7_d2_refined_drift_s4
+19:07:02 final_run e7 d2_refined_drift 4 -> <local path>\D3_causal_rl\results\final
+[e7 d2_refined_drift P-cm-M1 s4] it 40 ep 640: ret -1.306 L 1.082 cost 4.5 H/I/R 2.4/6.8/0.8 ent 0.22 kl 0.0020 t 9.8s
+[e7 d2_refined_drift P-cm-M1 s4] it 45 ep 720: ret -1.389 L 1.096 cost 5.9 H/I/R 4.0/4.2/1.6 ent 0.18 kl 0.0014 t 7.5s
+[e7 d2_refined_drift P-cm-M1 s4] it 50 ep 800: ret -1.471 L 1.154 cost 6.3 H/I/R 4.5/4.9/1.2 ent 0.19 kl 0.0029 t 9.4s
+[e7 d2_refined_drift P-cm-M1 s4] it 55 ep 880: ret -1.377 L 1.105 cost 5.5 H/I/R 3.7/5.7/0.7 ent 0.18 kl 0.0019 t 10.6s
+[e7 d2_refined_drift P-cm-M1 s4] it 60 ep 960: ret -1.120 L 0.916 cost 4.1 H/I/R 2.7/4.4/0.6 ent 0.13 kl 0.0007 t 6.7s
+[e7 d2_refined_drift P-cm-M1 s4] it 65 ep 1040: ret -1.488 L 1.231 cost 5.1 H/I/R 3.5/4.3/1.1 ent 0.13 kl 0.0001 t 6.5s
+[e7 d2_refined_drift P-cm-M1 s4] it 70 ep 1120: ret -1.090 L 0.904 cost 3.7 H/I/R 2.8/2.6/0.6 ent 0.10 kl 0.0005 t 5.9s
+[e7 d2_refined_drift P-cm-M1 s4] it 75 ep 1200: ret -1.011 L 0.829 cost 3.6 H/I/R 2.9/2.4/0.3 ent 0.08 kl 0.0013 t 7.6s
+[e7 d2_refined_drift P-cm-M1 s4] it 80 ep 1280: ret -1.192 L 1.016 cost 3.5 H/I/R 2.8/2.8/0.2 ent 0.08 kl 0.0011 t 8.0s
+[e7 d2_refined_drift P-cm-M1 s4] it 85 ep 1360: ret -1.316 L 1.163 cost 3.1 H/I/R 2.5/1.8/0.2 ent 0.06 kl 0.0005 t 6.5s
+[e7 d2_refined_drift P-cm-M1 s4] it 90 ep 1440: ret -1.019 L 0.863 cost 3.1 H/I/R 2.4/2.1/0.3 ent 0.08 kl 0.0009 t 8.2s
+[e7 d2_refined_drift P-cm-M1 s4] it 95 ep 1520: ret -0.887 L 0.769 cost 2.4 H/I/R 1.8/1.6/0.4 ent 0.06 kl -0.0001 t 7.2s
+[e7 d2_refined_drift P-cm-M1 s4] it 100 ep 1600: ret -1.242 L 1.132 cost 2.2 H/I/R 1.0/4.3/0.2 ent 0.08 kl 0.0011 t 10.7s
+19:15:19 done e7 d2_refined_drift 4

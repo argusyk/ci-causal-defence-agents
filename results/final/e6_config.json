@@ -1,0 +1,9 @@
+{
+ "blue_variant": "P-cm-M1",
+ "R": 2,
+ "N_RED": 768,
+ "N_BLUE": 320,
+ "N_EXPL": 1536,
+ "n_train_episodes": 1600,
+ "source": "results/FROZEN_CONFIG.json (e6, ppo.training_episodes_final); blue variant fixed on development data, not re-selected on the final seeds"
+}

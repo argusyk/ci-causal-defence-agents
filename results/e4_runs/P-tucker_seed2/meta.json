@@ -1,0 +1,213 @@
+{
+ "variant": "P-tucker",
+ "seed": 2,
+ "episodes": 1600,
+ "wall_s": 657.0561403000011,
+ "hp": {
+  "gamma": 0.99,
+  "lam": 0.95,
+  "lr_pi": 0.001,
+  "lr_v": 0.001,
+  "clip": 0.2,
+  "epochs": 4,
+  "minibatches": 4,
+  "ent": 0.01,
+  "vcoef": 1.0,
+  "max_grad": 0.5,
+  "batch_episodes": 16,
+  "reward_scale": 10.0,
+  "noop_bias": 4.0
+ },
+ "mask": [
+  [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ ],
+ "obs_model": "d2_refined",
+ "t_sim_s": 648.938354399992,
+ "t_update_s": 6.009272399987822,
+ "t_decomp_s": 1.761279900001682,
+ "n_decomp": 20,
+ "t_decomp_per_fit_s": 0.0880639950000841,
+ "decomp_share_of_training": 0.0026805622715853636,
+ "tucker": {
+  "ranks": [
+   8,
+   8,
+   4,
+   6
+  ],
+  "refit_every_iterations": 5,
+  "U_final": [
+   [
+    0.08915498423364766,
+    -0.14627828445448696,
+    -0.15648986438932652,
+    -0.06472706063268144
+   ],
+   [
+    0.12974117638538532,
+    -0.21821059209695645,
+    -0.18741662972733222,
+    -0.2840325162671909
+   ],
+   [
+    0.14660001497683017,
+    -0.2278713046443616,
+    -0.23415791640587877,
+    -0.13129307693958256
+   ],
+   [
+    0.16547882972055813,
+    -0.28074963531521707,
+    -0.30906996730625336,
+    0.4434961059565505
+   ],
+   [
+    0.14972803526990916,
+    -0.2618248184302854,
+    -0.1505254573927243,
+    -0.234327352318976
+   ],
+   [
+    0.13425985164959947,
+    -0.2248470400393288,
+    -0.10757935570301745,
+    -0.2352009818039122
+   ],
+   [
+    0.1796035656302601,
+    -0.27523312219013485,
+    -0.17294327696564035,
+    -0.23806051421768365
+   ],
+   [
+    0.20197092285808194,
+    -0.34314484943875,
+    -0.19273881872316,
+    0.5279024226694964
+   ],
+   [
+    0.12616506707341993,
+    -0.19449584852971533,
+    0.2687470178405908,
+    -0.15793876041220678
+   ],
+   [
+    0.13714299026560953,
+    -0.20730692431539655,
+    0.2782434906112072,
+    -0.2660352402685279
+   ],
+   [
+    0.16182617951915493,
+    -0.2277918434428322,
+    0.4113953486706979,
+    -0.1559567643248814
+   ],
+   [
+    0.18162337584226027,
+    -0.27338424937173345,
+    0.6077711398004089,
+    0.3681489260004752
+   ],
+   [
+    0.8479088009466558,
+    0.5293374706823548,
+    -0.021601004693245537,
+    0.0071510795247956924
+   ]
+  ]
+ },
+ "code_sha256": {
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/agents.py": "1998b001f311993cc448286785f3a6a2fdedb78d77e5d8289b9b70c51adca8c7",
+  "src/baselines.py": "a2a386f73e1f2de26ad89db602693880568808cdd5dba6a523d49fc424ab366d",
+  "src/causal.py": "63cb42db20ffcc112b727630886ecf09159e50058443485b597ccc22854a11f2",
+  "src/common.py": "71a321d27300595afa3fd38e6005f27b5f83c206578441d994af17bd52234b02",
+  "src/config.py": "79ad735b5cb72422f0b79bcecd9f91e53555d1143c32c26a8e2036eac401e918",
+  "src/d1bridge.py": "4f3025d231cbfa3742dd12e97e584ddba031b96b058dbeadb2e59cec605339ec",
+  "src/env.py": "5bd83140e069667b66187f62b9008cbdd0aa9beb8112695b92e263fe4581c1b6",
+  "src/evaluation.py": "fdeb179bc87773ecae099f575583424283cc122cf9ca3cf8a65ab5795ca35aeb",
+  "src/observation.py": "16a2c1643661d00cd08cc3598128339dcb8e1a007f169e01d27489637b1dea14",
+  "src/plotting.py": "21e42029f0cf5086db992842e1b7e1089a979ec4bd9d69df804c4427a41e75fd",
+  "src/red.py": "3688303fe7381765b223584892979789d92e019647c12f9f7540f4ed1e40c1bb",
+  "src/twin.py": "b569d0599a2f0be39a7ea37044c3dd404ba0e3d1db8553106918ccecf7e6078c",
+  "experiments/e1_figures.py": "9ce16f2bc7833c3bccfeff3de2f88605c5843665279b737d9df6a35d66c124a8",
+  "experiments/e1_throughput.py": "982b6620e1edf03d303a9de51c9b5877195cadac8b4532d96952e87cd9530597",
+  "experiments/e1_verification.py": "bed0588b16c73f640afc2d0427a4717106de4b47ccd938e1347e7d5bcf042f6e",
+  "experiments/e2_action_calibration.py": "18749babd70deb5544e8ce6279b5dadff29452796c5a71966ef502f07636235c",
+  "experiments/e2_b1_imputed.py": "15bf3a0400e18e69313b9ed9b31de7cf27e0196f17c52923550d4a58d61aacd6",
+  "experiments/e2_baselines.py": "f5cb29e373552b04998532b4816ec9ea040f521d6c786a44aa39f035747b4df1",
+  "experiments/e2_figures.py": "a7c5d9f66b21b07bedd420e70ef3379540cbdbdfc72fd71f5a99a875739e3d4b",
+  "experiments/e3_causal_discovery.py": "3ef511500ff82071f7561f7137b3bbcce1bc50951259144502107396be16e1e2",
+  "experiments/e3_figures.py": "f45edb592a8dcab1d5b537c73dada28bf59895fb759ea9c4952e9d2a48845443",
+  "experiments/e4_figures.py": "71be44bf96916f103bcea625f77ddf9ba088b7d6be6d7979ce33820a29119208",
+  "experiments/e4_learning.py": "24e1418a57e057dae66bf15fb7e11f6f3bb2bcc2b28b6a2a9868c0c35e364890",
+  "experiments/e5_attribution.py": "509b3e62fcd6fa3323a41cd15d7c555dfd13605da3d8380c45e5cc7cbff43055",
+  "experiments/e5_figures.py": "36db8e69af5a394817a11f37b793b7705d1a96d2e524f3dd7b4f2f3941309f9a",
+  "experiments/e6_adversary.py": "66ae513a3df42064f031cef601c14fa7c0b59f600637eb421adb29ba510ffeb4",
+  "experiments/e6_figures.py": "fa7e1ac5227af439fee757b34bbfe32768fe3aa534b4b2f963ed78ab1e827e10",
+  "experiments/e7_detector.py": "4ee5b5eb0bd71d8e4b068218963e4897bb07643c142707ce66d25acf0b2a9772",
+  "experiments/e7_figures.py": "716233659d0146a6af2bc7fea4b2dfb4930a62e8476afd12fe86b3456ff575b6",
+  "experiments/freeze.py": "736a597166ce3342968c18efd827e8d216408304a287a2cda259a198d20d78ab",
+  "experiments/scheduler.py": "4953b81a80a1cae9419ca2a180180456759234ba214cc84a6034d4fb16a66820"
+ },
+ "env": {
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "logical_cpus": 6,
+  "OMP_NUM_THREADS": "1",
+  "date": "2026-12-12 07:30:25",
+  "cpu_percent_at_start": 3.0,
+  "joblib": "1.6.0",
+  "torch": "2.14.0+cpu",
+  "tensorly": "0.10.0",
+  "pandas": "2.3.3",
+  "matplotlib": "3.11.2"
+ }
+}

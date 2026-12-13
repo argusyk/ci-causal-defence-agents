@@ -1,0 +1,104 @@
+{
+ "rule": "E2 addendum: B1 (D1 adaptive defence) with an imputed cost (coordinator decision, Phase 2).\n\nB1 raises protection without paying for it. Imputed cost = protection increase x time, priced at the harden rate\n(harden: delta p = 0.2 on every asset of a group for 20 min = cost_harden = 1 unit):\n  main (managed groups):  cost = sum_g [ mean_{a in g} int (p_a(t) - p0_a) dt ] / (dp_harden * H_h_s) * cost_harden\n  supplementary (all 27 assets, priced per asset at the rate of an average managed group, n = 4 assets):\n                          cost_all = sum_a int (p_a - p0_a) dt / (dp_harden * H_h_s * 4) * cost_harden\nwith p_a - p0_a = (p_max - p0_a) alpha_a(t) (D1 adaptive-defence state), integrated by Simpson's rule on 9 dense-\noutput points per epoch. Same evaluation episodes as E2 (stream \"eval\", 20 per seed x red; paired).\nOutput: results/e2_b1_imputed.csv, results/e2_b1_imputed.json.\n",
+ "by_red": [
+  {
+   "red": "S1",
+   "L_sum": 0.6785362707579493,
+   "cost": 1.5628582584790536,
+   "cost_all": 1.9876468821175413,
+   "ret": -0.756679183681902,
+   "ret_all": -0.7779186148638264,
+   "over_budget": 0.0
+  },
+  {
+   "red": "S2",
+   "L_sum": 0.44747490972653825,
+   "cost": 0.9490022978174756,
+   "cost_all": 0.7595183659582118,
+   "ret": -0.49492502461741206,
+   "ret_all": -0.4854508280244489,
+   "over_budget": 0.0
+  },
+  {
+   "red": "S3",
+   "L_sum": 1.1167486437379577,
+   "cost": 4.067211499630231,
+   "cost_all": 4.267322105026129,
+   "ret": -1.3201092187194694,
+   "ret_all": -1.3301147489892642,
+   "over_budget": 0.0
+  },
+  {
+   "red": "random",
+   "L_sum": 0.8646717683814473,
+   "cost": 2.873470977981619,
+   "cost_all": 3.111266864109818,
+   "ret": -1.0083453172805283,
+   "ret_all": -1.0202351115869384,
+   "over_budget": 0.0
+  },
+  {
+   "red": "switcher",
+   "L_sum": 1.2525212016472969,
+   "cost": 4.012182383533739,
+   "cost_all": 4.273821080784684,
+   "ret": -1.4531303208239836,
+   "ret_all": -1.466212255686531,
+   "over_budget": 0.0
+  }
+ ],
+ "pooled": {
+  "L_sum": 0.871990558850238,
+  "cost": 2.6929450834884237,
+  "cost_all": 2.8799150595992766,
+  "return": -1.0066378130246592,
+  "return_all": -1.015986311830202,
+  "per_seed_return": [
+   -1.0215436044724888,
+   -0.943121716001936,
+   -1.0552481185995526
+  ]
+ },
+ "max_abs_dL_vs_e2_B1": 2.220446049250313e-16,
+ "env": {
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "logical_cpus": 6,
+  "OMP_NUM_THREADS": "1",
+  "date": "2026-12-12 06:02:21",
+  "cpu_percent_at_start": 60.9,
+  "joblib": "1.6.0",
+  "torch": "2.14.0+cpu",
+  "tensorly": "0.10.0",
+  "pandas": "2.3.3",
+  "matplotlib": "3.11.2"
+ },
+ "code_sha256": {
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/agents.py": "3af65733ac101ee73f4b4728281d9149c502a28ce023c331d23bb931c9442ee7",
+  "src/baselines.py": "a2a386f73e1f2de26ad89db602693880568808cdd5dba6a523d49fc424ab366d",
+  "src/causal.py": "63cb42db20ffcc112b727630886ecf09159e50058443485b597ccc22854a11f2",
+  "src/common.py": "71a321d27300595afa3fd38e6005f27b5f83c206578441d994af17bd52234b02",
+  "src/config.py": "79ad735b5cb72422f0b79bcecd9f91e53555d1143c32c26a8e2036eac401e918",
+  "src/d1bridge.py": "4f3025d231cbfa3742dd12e97e584ddba031b96b058dbeadb2e59cec605339ec",
+  "src/env.py": "5bd83140e069667b66187f62b9008cbdd0aa9beb8112695b92e263fe4581c1b6",
+  "src/evaluation.py": "fdeb179bc87773ecae099f575583424283cc122cf9ca3cf8a65ab5795ca35aeb",
+  "src/observation.py": "16a2c1643661d00cd08cc3598128339dcb8e1a007f169e01d27489637b1dea14",
+  "src/plotting.py": "04b8aa29edcebea750f4ede716cd664b48803868632bb37b2efc37b695d5e44f",
+  "src/red.py": "3688303fe7381765b223584892979789d92e019647c12f9f7540f4ed1e40c1bb",
+  "src/twin.py": "b569d0599a2f0be39a7ea37044c3dd404ba0e3d1db8553106918ccecf7e6078c",
+  "experiments/e1_figures.py": "9ce16f2bc7833c3bccfeff3de2f88605c5843665279b737d9df6a35d66c124a8",
+  "experiments/e1_throughput.py": "982b6620e1edf03d303a9de51c9b5877195cadac8b4532d96952e87cd9530597",
+  "experiments/e1_verification.py": "bed0588b16c73f640afc2d0427a4717106de4b47ccd938e1347e7d5bcf042f6e",
+  "experiments/e2_action_calibration.py": "18749babd70deb5544e8ce6279b5dadff29452796c5a71966ef502f07636235c",
+  "experiments/e2_b1_imputed.py": "15bf3a0400e18e69313b9ed9b31de7cf27e0196f17c52923550d4a58d61aacd6",
+  "experiments/e2_baselines.py": "f5cb29e373552b04998532b4816ec9ea040f521d6c786a44aa39f035747b4df1",
+  "experiments/e2_figures.py": "a7c5d9f66b21b07bedd420e70ef3379540cbdbdfc72fd71f5a99a875739e3d4b",
+  "experiments/e3_causal_discovery.py": "3ef511500ff82071f7561f7137b3bbcce1bc50951259144502107396be16e1e2",
+  "experiments/e3_figures.py": "f45edb592a8dcab1d5b537c73dada28bf59895fb759ea9c4952e9d2a48845443",
+  "experiments/e4_learning.py": "d74e831cf39ac6c0c5736121d1fed5ec98a042dce392aeb52b069d9c2acf3112",
+  "experiments/e5_attribution.py": "2740051306bd557d2bfa07b6e587ce7192e018c26a3ab7cad83bd13ce0f54ed9"
+ }
+}

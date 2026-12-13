@@ -1,0 +1,226 @@
+2026-12-12 12:50:51 setup rc=0
+2026-12-12 12:50:51 start: 91 tasks, 91 pending, running elsewhere: [], output <local path>\D3_causal_rl\results\final
+2026-12-12 12:50:52 launched d3_final_e3_s3 pid=15328
+2026-12-12 12:50:57 launched d3_final_e3_s4 pid=19088
+2026-12-12 12:51:02 launched d3_final_e3_s5 pid=12680
+2026-12-12 13:10:28 finished d3_final_e3_s4 rc=0 output=ok; job-h done 0.32, projected total 25.0
+2026-12-12 13:10:29 launched d3_final_e3_s6 pid=1808
+2026-12-12 13:11:14 finished d3_final_e3_s3 rc=0 output=ok; job-h done 0.99, projected total 25.9
+2026-12-12 13:11:14 finished d3_final_e3_s5 rc=0 output=ok; job-h done 0.99, projected total 25.7
+2026-12-12 13:11:15 launched d3_final_e3_s7 pid=4488
+2026-12-12 13:11:20 launched d3_final_e4_P-cm-M1_s3 pid=2184
+2026-12-12 13:21:10 finished d3_final_e4_P-cm-M1_s3 rc=0 output=ok; job-h done 1.15, projected total 24.6
+2026-12-12 13:21:10 launched d3_final_e4_P-cm-M1_s4 pid=5916
+2026-12-12 13:29:46 finished d3_final_e3_s6 rc=0 output=ok; job-h done 1.47, projected total 24.6
+2026-12-12 13:29:46 launched d3_final_e4_P-cm-M1_s5 pid=15868
+2026-12-12 13:30:32 finished d3_final_e3_s7 rc=0 output=ok; job-h done 1.79, projected total 24.6
+2026-12-12 13:30:32 launched d3_final_e4_P-cm-M1_s6 pid=12492
+2026-12-12 13:33:00 finished d3_final_e4_P-cm-M1_s4 rc=0 output=ok; job-h done 1.98, projected total 25.2
+2026-12-12 13:33:01 launched d3_final_e4_P-cm-M1_s7 pid=7960
+2026-12-12 13:40:17 finished d3_final_e4_P-cm-M1_s5 rc=0 output=ok; job-h done 2.16, projected total 25.1
+2026-12-12 13:40:17 launched d3_final_e6_s3 pid=14524
+2026-12-12 13:41:03 finished d3_final_e4_P-cm-M1_s6 rc=0 output=ok; job-h done 2.33, projected total 24.3
+2026-12-12 13:41:04 launched d3_final_e6_s4 pid=284
+2026-12-12 13:42:52 finished d3_final_e4_P-cm-M1_s7 rc=0 output=ok; job-h done 2.49, projected total 23.4
+2026-12-12 13:42:52 launched d3_final_e6_s5 pid=7764
+2026-12-12 14:52:18 finished d3_final_e6_s4 rc=0 output=ok; job-h done 3.68, projected total 21.1
+2026-12-12 14:52:18 launched d3_final_e6_s6 pid=12996
+2026-12-12 14:55:30 finished d3_final_e6_s3 rc=0 output=ok; job-h done 4.92, projected total 20.9
+2026-12-12 14:55:31 launched d3_final_e6_s7 pid=13416
+2026-12-12 15:26:32 finished d3_final_e6_s5 rc=0 output=ok; job-h done 6.65, projected total 22.1
+2026-12-12 15:26:33 launched d3_final_e2_s3 pid=15448
+2026-12-12 15:32:09 finished d3_final_e2_s3 rc=0 output=ok; job-h done 6.74, projected total 21.7
+2026-12-12 15:32:10 launched d3_final_e2_s4 pid=17088
+2026-12-12 15:37:28 finished d3_final_e2_s4 rc=0 output=ok; job-h done 6.82, projected total 21.6
+2026-12-12 15:37:28 launched d3_final_e2_s5 pid=15016
+2026-12-12 15:42:45 finished d3_final_e2_s5 rc=0 output=ok; job-h done 6.91, projected total 21.5
+2026-12-12 15:42:46 launched d3_final_e2_s6 pid=14400
+2026-12-12 15:48:04 finished d3_final_e2_s6 rc=0 output=ok; job-h done 7.00, projected total 21.4
+2026-12-12 15:48:04 launched d3_final_e2_s7 pid=14288
+2026-12-12 15:53:23 finished d3_final_e2_s7 rc=0 output=ok; job-h done 7.08, projected total 21.3
+2026-12-12 15:53:23 launched d3_final_e4_P-scalar_s3 pid=13720
+2026-12-12 16:04:10 finished d3_final_e6_s6 rc=0 output=ok; job-h done 8.27, projected total 21.5
+2026-12-12 16:04:11 launched d3_final_e4_P-dec_s3 pid=3260
+2026-12-12 16:04:36 finished d3_final_e4_P-scalar_s3 rc=0 output=ok; job-h done 8.46, projected total 21.6
+2026-12-12 16:04:36 launched d3_final_e4_P-cm-learned_s3 pid=6024
+2026-12-12 16:05:42 finished d3_final_e6_s7 rc=0 output=ok; job-h done 9.62, projected total 21.9
+2026-12-12 16:05:43 launched d3_final_e4_P-cm-oracle_s3 pid=19200
+2026-12-12 16:14:43 finished d3_final_e4_P-cm-learned_s3 rc=0 output=ok; job-h done 9.79, projected total 21.8
+2026-12-12 16:14:43 launched d3_final_e4_P-tucker_s3 pid=12336
+2026-12-12 16:16:10 finished d3_final_e4_P-dec_s3 rc=0 output=ok; job-h done 9.98, projected total 21.9
+2026-12-12 16:16:10 launched d3_final_e4_P-scalar_s4 pid=18364
+2026-12-12 16:16:15 finished d3_final_e4_P-cm-oracle_s3 rc=0 output=ok; job-h done 10.16, projected total 22.0
+2026-12-12 16:16:15 launched d3_final_e4_P-dec_s4 pid=2040
+2026-12-12 16:28:45 finished d3_final_e4_P-tucker_s3 rc=0 output=ok; job-h done 10.39, projected total 22.2
+2026-12-12 16:28:45 launched d3_final_e4_P-cm-learned_s4 pid=6960
+2026-12-12 16:29:52 finished d3_final_e4_P-scalar_s4 rc=0 output=ok; job-h done 10.61, projected total 22.3
+2026-12-12 16:29:53 launched d3_final_e4_P-cm-oracle_s4 pid=18188
+2026-12-12 16:29:58 finished d3_final_e4_P-dec_s4 rc=0 output=ok; job-h done 10.84, projected total 22.5
+2026-12-12 16:29:58 launched d3_final_e4_P-tucker_s4 pid=16984
+2026-12-12 16:40:21 finished d3_final_e4_P-cm-learned_s4 rc=0 output=ok; job-h done 11.03, projected total 22.5
+2026-12-12 16:40:22 launched d3_final_e4_P-scalar_s5 pid=8872
+2026-12-12 16:41:29 finished d3_final_e4_P-tucker_s4 rc=0 output=ok; job-h done 11.22, projected total 22.6
+2026-12-12 16:41:30 launched d3_final_e4_P-dec_s5 pid=12932
+2026-12-12 16:41:55 finished d3_final_e4_P-cm-oracle_s4 rc=0 output=ok; job-h done 11.41, projected total 22.6
+2026-12-12 16:41:56 launched d3_final_e4_P-cm-learned_s5 pid=17476
+2026-12-12 16:56:41 finished d3_final_e4_P-scalar_s5 rc=0 output=ok; job-h done 11.68, projected total 22.8
+2026-12-12 16:58:45 finished d3_final_e4_P-dec_s5 rc=0 output=ok; job-h done 11.97, projected total 23.2
+2026-12-12 16:58:46 launched d3_final_e4_P-cm-oracle_s5 pid=17856
+2026-12-12 17:00:57 finished d3_final_e4_P-cm-learned_s5 rc=0 output=ok; job-h done 12.28, projected total 23.5
+2026-12-12 17:00:58 launched d3_final_e4_P-tucker_s5 pid=19136
+2026-12-12 17:04:56 launched d3_final_e4_P-scalar_s6 pid=3680
+2026-12-12 17:05:28 start: 91 tasks, 55 pending, running elsewhere: ['d3_final_e4_P-cm-oracle_s5', 'd3_final_e4_P-scalar_s6', 'd3_final_e4_P-tucker_s5'], output <local path>\D3_causal_rl\results\final
+2026-12-12 17:05:45 another final scheduler is running (pid 17236); this one exits
+2026-12-12 17:13:35 launched d3_final_e4_P-dec_s6 pid=18944
+2026-12-12 17:13:40 requeued d3_final_e4_P-dec_s6 (retry 1 of 2, resumes from its checkpoints)
+2026-12-12 17:13:40 finished d3_final_e4_P-dec_s6 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:13:41 launched d3_final_e4_P-cm-learned_s6 pid=3520
+2026-12-12 17:13:46 requeued d3_final_e4_P-cm-learned_s6 (retry 1 of 2, resumes from its checkpoints)
+2026-12-12 17:13:46 finished d3_final_e4_P-cm-learned_s6 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:13:47 launched d3_final_e4_P-cm-oracle_s6 pid=16148
+2026-12-12 17:13:52 requeued d3_final_e4_P-cm-oracle_s6 (retry 1 of 2, resumes from its checkpoints)
+2026-12-12 17:13:52 finished d3_final_e4_P-cm-oracle_s6 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:13:53 launched d3_final_e4_P-tucker_s6 pid=3084
+2026-12-12 17:13:58 requeued d3_final_e4_P-tucker_s6 (retry 1 of 2, resumes from its checkpoints)
+2026-12-12 17:13:58 finished d3_final_e4_P-tucker_s6 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:13:59 launched d3_final_e4_P-scalar_s7 pid=3688
+2026-12-12 17:14:04 requeued d3_final_e4_P-scalar_s7 (retry 1 of 2, resumes from its checkpoints)
+2026-12-12 17:14:04 finished d3_final_e4_P-scalar_s7 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:14:05 launched d3_final_e4_P-dec_s7 pid=11524
+2026-12-12 17:14:10 requeued d3_final_e4_P-dec_s7 (retry 1 of 2, resumes from its checkpoints)
+2026-12-12 17:14:10 finished d3_final_e4_P-dec_s7 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:14:11 launched d3_final_e4_P-cm-learned_s7 pid=10388
+2026-12-12 17:14:16 requeued d3_final_e4_P-cm-learned_s7 (retry 1 of 2, resumes from its checkpoints)
+2026-12-12 17:14:16 finished d3_final_e4_P-cm-learned_s7 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:14:17 launched d3_final_e4_P-cm-oracle_s7 pid=4880
+2026-12-12 17:14:22 requeued d3_final_e4_P-cm-oracle_s7 (retry 1 of 2, resumes from its checkpoints)
+2026-12-12 17:14:22 finished d3_final_e4_P-cm-oracle_s7 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:14:23 launched d3_final_e4_P-tucker_s7 pid=17752
+2026-12-12 17:14:28 requeued d3_final_e4_P-tucker_s7 (retry 1 of 2, resumes from its checkpoints)
+2026-12-12 17:14:28 finished d3_final_e4_P-tucker_s7 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:14:29 launched d3_final_e4_P-dec_s6 pid=17928
+2026-12-12 17:14:34 requeued d3_final_e4_P-dec_s6 (retry 2 of 2, resumes from its checkpoints)
+2026-12-12 17:14:34 finished d3_final_e4_P-dec_s6 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:14:35 launched d3_final_e4_P-cm-learned_s6 pid=2272
+2026-12-12 17:14:40 requeued d3_final_e4_P-cm-learned_s6 (retry 2 of 2, resumes from its checkpoints)
+2026-12-12 17:14:40 finished d3_final_e4_P-cm-learned_s6 rc=1 output=MISSING -> FAILED; job-h done 12.53, projected total 23.3
+2026-12-12 17:15:06 PREFLIGHT FAILED: the job environment cannot import the dependencies; nothing launched. dateutil: No module named 'dateutil'
+2026-12-12 17:16:01 PREFLIGHT FAILED: the job environment cannot import the dependencies; nothing launched. dateutil: No module named 'dateutil'
+2026-12-12 17:20:34 start: 91 tasks, 55 pending, running elsewhere: [], output <local path>\D3_causal_rl\results\final
+2026-12-12 17:20:35 launched d3_final_e4_P-dec_s6 pid=9128
+2026-12-12 17:20:41 launched d3_final_e4_P-cm-learned_s6 pid=14112
+2026-12-12 17:20:47 launched d3_final_e4_P-cm-oracle_s6 pid=4200
+2026-12-12 17:30:08 finished d3_final_e4_P-cm-oracle_s6 rc=0 output=ok; job-h done 13.11, projected total 23.5
+2026-12-12 17:30:09 launched d3_final_e4_P-tucker_s6 pid=6228
+2026-12-12 17:30:35 finished d3_final_e4_P-cm-learned_s6 rc=0 output=ok; job-h done 13.27, projected total 23.5
+2026-12-12 17:30:37 launched d3_final_e4_P-scalar_s7 pid=8180
+2026-12-12 17:31:24 finished d3_final_e4_P-dec_s6 rc=0 output=ok; job-h done 13.45, projected total 23.4
+2026-12-12 17:31:26 launched d3_final_e4_P-dec_s7 pid=8684
+2026-12-12 17:39:41 finished d3_final_e4_P-tucker_s6 rc=0 output=ok; job-h done 13.60, projected total 23.4
+2026-12-12 17:39:42 launched d3_final_e4_P-cm-learned_s7 pid=18380
+2026-12-12 17:40:51 finished d3_final_e4_P-dec_s7 rc=0 output=ok; job-h done 13.76, projected total 23.3
+2026-12-12 17:40:52 launched d3_final_e4_P-cm-oracle_s7 pid=9904
+2026-12-12 17:41:17 finished d3_final_e4_P-scalar_s7 rc=0 output=ok; job-h done 13.93, projected total 23.3
+2026-12-12 17:41:18 launched d3_final_e4_P-tucker_s7 pid=2212
+2026-12-12 17:48:51 finished d3_final_e4_P-cm-learned_s7 rc=0 output=ok; job-h done 14.08, projected total 23.2
+2026-12-12 17:48:52 launched d3_final_e7_none_s3 pid=18588
+2026-12-12 17:49:17 finished d3_final_e4_P-cm-oracle_s7 rc=0 output=ok; job-h done 14.22, projected total 23.1
+2026-12-12 17:49:18 launched d3_final_e7_d2_original_s3 pid=13168
+2026-12-12 17:49:44 finished d3_final_e4_P-tucker_s7 rc=0 output=ok; job-h done 14.35, projected total 23.1
+2026-12-12 17:49:45 launched d3_final_e7_perfect_s3 pid=6628
+2026-12-12 17:58:04 finished d3_final_e7_d2_original_s3 rc=0 output=ok; job-h done 14.50, projected total 21.8
+2026-12-12 17:58:05 launched d3_final_e7_d2_refined_drift_s3 pid=11256
+2026-12-12 17:58:52 finished d3_final_e7_perfect_s3 rc=0 output=ok; job-h done 14.65, projected total 21.8
+2026-12-12 17:58:53 launched d3_final_e7_none_s4 pid=7652
+2026-12-12 17:58:58 finished d3_final_e7_none_s3 rc=0 output=ok; job-h done 14.81, projected total 22.0
+2026-12-12 17:58:59 launched d3_final_e7_d2_original_s4 pid=16468
+2026-12-12 18:07:33 finished d3_final_e7_d2_refined_drift_s3 rc=0 output=ok; job-h done 14.97, projected total 21.9
+2026-12-12 18:07:34 launched d3_final_e7_perfect_s4 pid=15332
+2026-12-12 18:09:23 finished d3_final_e7_none_s4 rc=0 output=ok; job-h done 15.14, projected total 22.0
+2026-12-12 18:09:24 launched d3_final_e7_d2_refined_drift_s4 pid=11640
+2026-12-12 18:09:49 finished d3_final_e7_d2_original_s4 rc=0 output=ok; job-h done 15.31, projected total 22.1
+2026-12-12 18:09:51 launched d3_final_e7_none_s5 pid=14364
+2026-12-12 19:06:50 start: 91 tasks, 40 pending, running elsewhere: [], output <local path>\D3_causal_rl\results\final
+2026-12-12 19:06:51 launched d3_final_e7_perfect_s4 pid=9048
+2026-12-12 19:06:57 launched d3_final_e7_d2_refined_drift_s4 pid=14752
+2026-12-12 19:07:04 launched d3_final_e7_none_s5 pid=11516
+2026-12-12 19:15:22 finished d3_final_e7_d2_refined_drift_s4 rc=0 output=ok; job-h done 15.45, projected total 22.0
+2026-12-12 19:15:25 launched d3_final_e7_d2_original_s5 pid=7048
+2026-12-12 19:15:30 finished d3_final_e7_perfect_s4 rc=0 output=ok; job-h done 15.60, projected total 21.9
+2026-12-12 19:15:31 launched d3_final_e7_perfect_s5 pid=12976
+2026-12-12 19:15:57 finished d3_final_e7_none_s5 rc=0 output=ok; job-h done 15.74, projected total 21.9
+2026-12-12 19:15:58 launched d3_final_e7_d2_refined_drift_s5 pid=12812
+2026-12-12 19:28:07 finished d3_final_e7_d2_original_s5 rc=0 output=ok; job-h done 16.16, projected total 22.2
+2026-12-12 19:28:07 finished d3_final_e7_perfect_s5 rc=0 output=ok; job-h done 16.16, projected total 22.2
+2026-12-12 19:28:08 launched d3_final_e7_none_s6 pid=18560
+2026-12-12 19:28:14 launched d3_final_e7_d2_original_s6 pid=6380
+2026-12-12 19:31:09 finished d3_final_e7_d2_refined_drift_s5 rc=0 output=ok; job-h done 16.40, projected total 22.2
+2026-12-12 19:31:10 launched d3_final_e7_perfect_s6 pid=1764
+2026-12-12 19:37:58 finished d3_final_e7_none_s6 rc=0 output=ok; job-h done 16.72, projected total 22.3
+2026-12-12 19:37:58 finished d3_final_e7_d2_original_s6 rc=0 output=ok; job-h done 16.72, projected total 22.2
+2026-12-12 19:37:59 launched d3_final_e7_d2_refined_drift_s6 pid=17300
+2026-12-12 19:38:05 launched d3_final_e7_none_s7 pid=10924
+2026-12-12 19:40:18 finished d3_final_e7_perfect_s6 rc=0 output=ok; job-h done 16.87, projected total 22.1
+2026-12-12 19:40:19 launched d3_final_e7_d2_original_s7 pid=4228
+2026-12-12 19:47:11 finished d3_final_e7_none_s7 rc=0 output=ok; job-h done 17.02, projected total 22.1
+2026-12-12 19:47:12 launched d3_final_e7_perfect_s7 pid=15568
+2026-12-12 19:47:17 finished d3_final_e7_d2_refined_drift_s6 rc=0 output=ok; job-h done 17.17, projected total 22.1
+2026-12-12 19:47:18 launched d3_final_e7_d2_refined_drift_s7 pid=568
+2026-12-12 19:49:55 finished d3_final_e7_d2_original_s7 rc=0 output=ok; job-h done 17.33, projected total 22.0
+2026-12-12 19:49:56 launched d3_final_e4eval_s3 pid=1956
+2026-12-12 19:54:37 finished d3_final_e4eval_s3 rc=0 output=ok; job-h done 17.41, projected total 22.0
+2026-12-12 19:54:38 launched d3_final_e4eval_s4 pid=1972
+2026-12-12 19:56:32 finished d3_final_e7_perfect_s7 rc=0 output=ok; job-h done 17.56, projected total 22.1
+2026-12-12 19:56:33 launched d3_final_e4eval_s5 pid=1660
+2026-12-12 19:56:59 finished d3_final_e7_d2_refined_drift_s7 rc=0 output=ok; job-h done 17.72, projected total 22.1
+2026-12-12 19:57:00 launched d3_final_e4eval_s6 pid=10896
+2026-12-12 19:58:33 finished d3_final_e4eval_s4 rc=0 output=ok; job-h done 17.78, projected total 22.1
+2026-12-12 19:58:35 launched d3_final_e4eval_s7 pid=17780
+2026-12-12 20:00:30 finished d3_final_e4eval_s6 rc=0 output=ok; job-h done 17.83, projected total 22.0
+2026-12-12 20:00:31 launched d3_final_hoa_s3 pid=6572
+2026-12-12 20:01:42 finished d3_final_e4eval_s5 rc=0 output=ok; job-h done 17.92, projected total 21.9
+2026-12-12 20:01:43 launched d3_final_hoa_s4 pid=1140
+2026-12-12 20:01:48 finished d3_final_e4eval_s7 rc=0 output=ok; job-h done 17.97, projected total 21.8
+2026-12-12 20:01:49 launched d3_final_hoa_s5 pid=11924
+2026-12-12 20:20:46 finished d3_final_hoa_s4 rc=0 output=ok; job-h done 18.28, projected total 21.7
+2026-12-12 20:20:47 launched d3_final_hoa_s6 pid=19168
+2026-12-12 20:22:18 finished d3_final_hoa_s3 rc=0 output=ok; job-h done 18.64, projected total 21.8
+2026-12-12 20:22:19 launched d3_final_hoa_s7 pid=1864
+2026-12-12 20:25:46 finished d3_final_hoa_s5 rc=0 output=ok; job-h done 19.04, projected total 21.9
+2026-12-12 20:25:47 launched d3_final_e7eval_s3 pid=17736
+2026-12-12 20:34:06 finished d3_final_e7eval_s3 rc=0 output=ok; job-h done 19.18, projected total 21.8
+2026-12-12 20:34:08 launched d3_final_e7eval_s4 pid=16996
+2026-12-12 20:38:18 finished d3_final_hoa_s6 rc=0 output=ok; job-h done 19.47, projected total 21.8
+2026-12-12 20:38:19 launched d3_final_e7eval_s5 pid=9460
+2026-12-12 20:39:29 finished d3_final_hoa_s7 rc=0 output=ok; job-h done 19.75, projected total 21.9
+2026-12-12 20:39:30 launched d3_final_e7eval_s6 pid=7172
+2026-12-12 20:42:34 finished d3_final_e7eval_s4 rc=0 output=ok; job-h done 19.88, projected total 21.9
+2026-12-12 20:42:35 launched d3_final_e7eval_s7 pid=19064
+2026-12-12 20:47:13 finished d3_final_e7eval_s6 rc=0 output=ok; job-h done 20.01, projected total 21.8
+2026-12-12 20:47:14 launched d3_final_hob_s3 pid=1772
+2026-12-12 20:47:19 finished d3_final_e7eval_s5 rc=0 output=ok; job-h done 20.16, projected total 21.8
+2026-12-12 20:47:20 launched d3_final_hob_s4 pid=9792
+2026-12-12 20:50:02 finished d3_final_e7eval_s7 rc=0 output=ok; job-h done 20.27, projected total 21.8
+2026-12-12 20:50:03 launched d3_final_hob_s5 pid=9644
+2026-12-12 20:56:35 finished d3_final_hob_s3 rc=0 output=ok; job-h done 20.43, projected total 21.8
+2026-12-12 20:56:36 launched d3_final_hob_s6 pid=11748
+2026-12-12 20:57:23 finished d3_final_hob_s4 rc=0 output=ok; job-h done 20.59, projected total 21.8
+2026-12-12 20:57:24 launched d3_final_hob_s7 pid=19320
+2026-12-12 21:01:38 finished d3_final_hob_s5 rc=0 output=ok; job-h done 20.78, projected total 21.8
+2026-12-12 21:01:40 launched d3_final_e5_0 pid=3360
+2026-12-12 21:05:30 finished d3_final_hob_s6 rc=0 output=ok; job-h done 20.93, projected total 21.8
+2026-12-12 21:05:31 launched d3_final_e5_1 pid=2236
+2026-12-12 21:05:56 finished d3_final_hob_s7 rc=0 output=ok; job-h done 21.07, projected total 21.8
+2026-12-12 21:05:57 launched d3_final_e5_2 pid=16632
+2026-12-12 21:09:40 finished d3_final_e5_0 rc=0 output=ok; job-h done 21.20, projected total 21.9
+2026-12-12 21:09:41 launched d3_final_kstep_0 pid=1048
+2026-12-12 21:12:20 finished d3_final_e5_1 rc=0 output=ok; job-h done 21.31, projected total 21.8
+2026-12-12 21:12:22 launched d3_final_kstep_1 pid=2800
+2026-12-12 21:12:47 finished d3_final_e5_2 rc=0 output=ok; job-h done 21.42, projected total 21.8
+2026-12-12 21:12:48 launched d3_final_kstep_2 pid=6624
+2026-12-12 21:20:55 finished d3_final_kstep_0 rc=0 output=ok; job-h done 21.60, projected total 21.8
+2026-12-12 21:21:36 finished d3_final_kstep_1 rc=0 output=ok; job-h done 21.76, projected total 21.8
+2026-12-12 21:21:57 finished d3_final_kstep_2 rc=0 output=ok; job-h done 21.91, projected total 21.9
+2026-12-12 21:21:57 failed: []; pending: []; job-h 21.91; wall 2.25 h
+2026-12-12 21:22:17 inline aggregate rc=0
+2026-12-12 21:22:17 scheduler done

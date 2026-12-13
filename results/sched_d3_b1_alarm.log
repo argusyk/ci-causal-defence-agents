@@ -1,0 +1,7 @@
+      variant         obs_model  ret_mean  ret_min  ret_max      L   cost
+0    B1-alarm       d2_original    -1.368   -1.424   -1.270  1.156  4.248
+1    B1-alarm        d2_refined    -0.960   -1.005   -0.884  0.723  4.741
+2    B1-alarm  d2_refined_drift    -1.036   -1.087   -0.950  0.667  7.376
+3    B1-alarm              none    -1.493   -1.588   -1.370  1.492  0.001
+4    B1-alarm           perfect    -0.859   -0.905   -0.797  0.635  4.493
+5  B1-managed        d2_refined    -1.007   -1.056   -0.943  0.872  2.693

@@ -1,0 +1,36 @@
+09:33:03 start: 17 pending, running elsewhere: []
+09:33:03 launched d3_e7_d2_refined_drift_s0 pid=21292
+09:33:19 launched d3_e7_none_s1 pid=16500
+09:33:34 launched d3_e7_d2_original_s1 pid=18388
+09:47:50 finished d3_e7_none_s1 rc=0 output=ok
+09:47:51 launched d3_e7_perfect_s1 pid=5144
+09:48:36 finished d3_e7_d2_original_s1 rc=0 output=ok
+09:48:37 launched d3_e7_d2_refined_drift_s1 pid=13220
+09:51:52 finished d3_e7_d2_refined_drift_s0 rc=0 output=ok
+09:51:54 launched d3_e7_none_s2 pid=19096
+10:01:09 finished d3_e7_d2_refined_drift_s1 rc=0 output=ok
+10:01:10 launched d3_e7_d2_original_s2 pid=8680
+10:02:55 finished d3_e7_perfect_s1 rc=0 output=ok
+10:02:55 launched d3_e7_perfect_s2 pid=8560
+10:06:10 finished d3_e7_none_s2 rc=0 output=ok
+10:06:10 launched d3_e7_d2_refined_drift_s2 pid=18500
+10:14:26 finished d3_e7_d2_original_s2 rc=0 output=ok
+10:14:26 launched d3_e5_2 pid=16360
+10:16:41 finished d3_e7_perfect_s2 rc=0 output=ok
+10:16:41 launched d3_b1_alarm pid=8624
+10:19:57 finished d3_e5_2 rc=0 output=ok
+10:19:57 inline inline_e5_aggregate
+10:20:08 inline inline_e5_aggregate rc=0
+10:20:23 launched d3_e4_pilot_eval pid=15520
+10:21:08 finished d3_e7_d2_refined_drift_s2 rc=0 output=ok
+10:21:09 launched d3_e7_eval_s0 pid=16372
+10:28:24 finished d3_e4_pilot_eval rc=0 output=ok
+10:28:25 launched d3_e7_eval_s1 pid=16320
+10:28:40 finished d3_b1_alarm rc=0 output=ok
+10:28:41 launched d3_e7_eval_s2 pid=17024
+10:33:26 finished d3_e7_eval_s0 rc=0 output=ok
+10:37:56 finished d3_e7_eval_s1 rc=0 output=ok
+10:39:26 finished d3_e7_eval_s2 rc=0 output=ok
+10:39:26 inline inline_e7_aggregate
+10:39:34 inline inline_e7_aggregate rc=0
+10:39:49 scheduler done

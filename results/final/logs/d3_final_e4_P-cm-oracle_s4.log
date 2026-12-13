@@ -1,0 +1,23 @@
+16:29:57 final_run e4 P-cm-oracle 4 -> <local path>\D3_causal_rl\results\final
+[e4_runs P-cm-oracle s4] it 5 ep 80: ret -1.379 L 1.162 cost 4.3 H/I/R 2.3/3.7/2.2 ent 0.22 kl 0.0019 t 7.9s
+[e4_runs P-cm-oracle s4] it 10 ep 160: ret -1.730 L 1.585 cost 2.9 H/I/R 0.9/4.1/2.0 ent 0.16 kl 0.0010 t 5.6s
+[e4_runs P-cm-oracle s4] it 15 ep 240: ret -1.609 L 1.478 cost 2.6 H/I/R 0.9/3.4/1.7 ent 0.15 kl -0.0000 t 7.5s
+[e4_runs P-cm-oracle s4] it 20 ep 320: ret -1.513 L 1.432 cost 1.6 H/I/R 0.4/4.1/0.3 ent 0.14 kl 0.0007 t 7.0s
+[e4_runs P-cm-oracle s4] it 25 ep 400: ret -1.384 L 1.286 cost 2.0 H/I/R 0.6/3.6/1.0 ent 0.13 kl 0.0013 t 8.0s
+[e4_runs P-cm-oracle s4] it 30 ep 480: ret -1.360 L 1.288 cost 1.4 H/I/R 0.5/2.6/0.6 ent 0.09 kl 0.0001 t 5.9s
+[e4_runs P-cm-oracle s4] it 35 ep 560: ret -1.281 L 1.228 cost 1.1 H/I/R 0.4/1.9/0.3 ent 0.09 kl 0.0007 t 6.5s
+[e4_runs P-cm-oracle s4] it 40 ep 640: ret -1.281 L 1.146 cost 2.7 H/I/R 1.8/3.4/0.2 ent 0.12 kl 0.0006 t 9.5s
+[e4_runs P-cm-oracle s4] it 45 ep 720: ret -1.287 L 1.101 cost 3.7 H/I/R 2.6/4.1/0.3 ent 0.11 kl 0.0020 t 9.3s
+[e4_runs P-cm-oracle s4] it 50 ep 800: ret -1.334 L 1.160 cost 3.5 H/I/R 1.9/5.5/0.3 ent 0.12 kl 0.0013 t 8.5s
+[e4_runs P-cm-oracle s4] it 55 ep 880: ret -1.313 L 1.098 cost 4.3 H/I/R 2.7/5.6/0.4 ent 0.14 kl 0.0001 t 8.6s
+[e4_runs P-cm-oracle s4] it 60 ep 960: ret -1.080 L 0.899 cost 3.6 H/I/R 1.6/7.1/0.6 ent 0.10 kl 0.0022 t 6.5s
+[e4_runs P-cm-oracle s4] it 65 ep 1040: ret -1.355 L 1.168 cost 3.7 H/I/R 2.3/4.9/0.4 ent 0.09 kl 0.0006 t 7.3s
+[e4_runs P-cm-oracle s4] it 70 ep 1120: ret -1.093 L 0.899 cost 3.9 H/I/R 3.0/3.1/0.2 ent 0.09 kl 0.0002 t 5.9s
+[e4_runs P-cm-oracle s4] it 75 ep 1200: ret -1.011 L 0.815 cost 3.9 H/I/R 3.0/3.3/0.2 ent 0.08 kl 0.0032 t 8.3s
+[e4_runs P-cm-oracle s4] it 80 ep 1280: ret -1.195 L 1.039 cost 3.1 H/I/R 2.4/2.4/0.2 ent 0.06 kl 0.0006 t 7.5s
+[e4_runs P-cm-oracle s4] it 85 ep 1360: ret -1.271 L 1.114 cost 3.1 H/I/R 2.3/2.7/0.3 ent 0.07 kl 0.0004 t 6.6s
+[e4_runs P-cm-oracle s4] it 90 ep 1440: ret -1.018 L 0.828 cost 3.8 H/I/R 3.0/2.2/0.5 ent 0.08 kl 0.0012 t 6.2s
+[e4_runs P-cm-oracle s4] it 95 ep 1520: ret -0.890 L 0.783 cost 2.1 H/I/R 1.6/1.1/0.6 ent 0.05 kl 0.0002 t 6.6s
+[e4_runs P-cm-oracle s4] it 100 ep 1600: ret -1.243 L 1.078 cost 3.3 H/I/R 2.8/1.8/0.2 ent 0.07 kl 0.0012 t 6.3s
+done P-cm-oracle seed 4: 699 s
+16:41:40 done e4 P-cm-oracle 4

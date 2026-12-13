@@ -1,0 +1,18 @@
+08:05:46 start: 24 pending, running elsewhere: []
+08:05:46 launched d3_e6_s0 pid=8624
+08:06:01 launched d3_e6_s1 pid=4240
+08:06:16 launched d3_e6_s2 pid=5876
+08:56:03 finished d3_e6_s1 rc=0 output=ok
+08:56:03 launched d3_e7_none_s0 pid=9268
+09:07:48 finished d3_e6_s2 rc=0 output=ok
+09:07:48 finished d3_e7_none_s0 rc=0 output=ok
+09:07:49 launched d3_e7_d2_original_s0 pid=7344
+09:08:04 launched d3_e7_perfect_s0 pid=14096
+09:18:49 finished d3_e7_d2_original_s0 rc=0 output=ok
+09:18:51 launched d3_e7_d2_refined_drift_s0 pid=15816
+09:22:36 finished d3_e6_s0 rc=0 output=ok
+09:22:36 finished d3_e7_perfect_s0 rc=0 output=ok
+09:22:36 inline inline_e6_aggregate
+09:22:43 inline inline_e6_aggregate rc=0
+09:22:58 launched d3_e7_none_s1 pid=6968
+09:23:13 launched d3_e7_d2_original_s1 pid=6460

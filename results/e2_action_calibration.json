@@ -1,0 +1,303 @@
+{
+ "summary": [
+  {
+   "case": "after",
+   "group": "GOV",
+   "action": "harden",
+   "gain": 0.0011552442419453276,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.09884475575805468,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.04884475575805467
+  },
+  {
+   "case": "after",
+   "group": "GOV",
+   "action": "isolate",
+   "gain": -0.005065853941635045,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.030065853941635048,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.017565853941635047
+  },
+  {
+   "case": "after",
+   "group": "GOV",
+   "action": "restore",
+   "gain": 0.0019248862475511855,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.048075113752448814,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.023075113752448816
+  },
+  {
+   "case": "after",
+   "group": "LAA",
+   "action": "harden",
+   "gain": 0.004503026461627122,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.09549697353837289,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.04549697353837288
+  },
+  {
+   "case": "after",
+   "group": "LAA",
+   "action": "isolate",
+   "gain": -0.0006249434235298606,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.02562494342352986,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.01312494342352986
+  },
+  {
+   "case": "after",
+   "group": "LAA",
+   "action": "restore",
+   "gain": 0.005653700910529709,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.04434629908947029,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.01934629908947029
+  },
+  {
+   "case": "after",
+   "group": "PLC",
+   "action": "harden",
+   "gain": 0.0049293015586258215,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.09507069844137418,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.04507069844137418
+  },
+  {
+   "case": "after",
+   "group": "PLC",
+   "action": "isolate",
+   "gain": -0.0011769324772923115,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.026176932477292313,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.013676932477292313
+  },
+  {
+   "case": "after",
+   "group": "PLC",
+   "action": "restore",
+   "gain": 0.0045277685899229375,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.045472231410077064,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.020472231410077063
+  },
+  {
+   "case": "during",
+   "group": "GOV",
+   "action": "harden",
+   "gain": 0.18218391481292603,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": 0.08218391481292603,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": 0.13218391481292605
+  },
+  {
+   "case": "during",
+   "group": "GOV",
+   "action": "isolate",
+   "gain": 0.02047338156306116,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.0045266184369388415,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": 0.00797338156306116
+  },
+  {
+   "case": "during",
+   "group": "GOV",
+   "action": "restore",
+   "gain": 0.013589357865222714,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.03641064213477729,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.011410642134777287
+  },
+  {
+   "case": "during",
+   "group": "LAA",
+   "action": "harden",
+   "gain": 0.41476384444549474,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": 0.31476384444549477,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": 0.36476384444549476
+  },
+  {
+   "case": "during",
+   "group": "LAA",
+   "action": "isolate",
+   "gain": 0.05436336392204515,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": 0.029363363922045152,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": 0.041863363922045156
+  },
+  {
+   "case": "during",
+   "group": "LAA",
+   "action": "restore",
+   "gain": 0.02870930143239085,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.021290698567609154,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": 0.0037093014323908457
+  },
+  {
+   "case": "during",
+   "group": "PLC",
+   "action": "harden",
+   "gain": 0.1363784906302031,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": 0.03637849063020309,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": 0.08637849063020309
+  },
+  {
+   "case": "during",
+   "group": "PLC",
+   "action": "isolate",
+   "gain": 0.014031579737700021,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.010968420262299978,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": 0.0015315797377000217
+  },
+  {
+   "case": "during",
+   "group": "PLC",
+   "action": "restore",
+   "gain": 0.00844780606654679,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.04155219393345321,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.01655219393345321
+  },
+  {
+   "case": "random",
+   "group": "GOV",
+   "action": "harden",
+   "gain": 0.025249222300920096,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.07475077769907991,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.02475077769907991
+  },
+  {
+   "case": "random",
+   "group": "GOV",
+   "action": "isolate",
+   "gain": -0.005190795773088987,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.030190795773088988,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.017690795773088987
+  },
+  {
+   "case": "random",
+   "group": "GOV",
+   "action": "restore",
+   "gain": 0.002533893999367489,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.04746610600063251,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.02246610600063251
+  },
+  {
+   "case": "random",
+   "group": "LAA",
+   "action": "harden",
+   "gain": 0.09666106519016034,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.0033389348098396728,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": 0.04666106519016033
+  },
+  {
+   "case": "random",
+   "group": "LAA",
+   "action": "isolate",
+   "gain": 0.010630398147764357,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.014369601852235644,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.0018696018522356417
+  },
+  {
+   "case": "random",
+   "group": "LAA",
+   "action": "restore",
+   "gain": 0.010254968780510009,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.03974503121948999,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.014745031219489993
+  },
+  {
+   "case": "random",
+   "group": "PLC",
+   "action": "harden",
+   "gain": 0.04439031292139766,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.055609687078602345,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.005609687078602342
+  },
+  {
+   "case": "random",
+   "group": "PLC",
+   "action": "isolate",
+   "gain": -0.0037054682288678257,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.02870546822886783,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.016205468228867828
+  },
+  {
+   "case": "random",
+   "group": "PLC",
+   "action": "restore",
+   "gain": 0.0021550841258371088,
+   "net[round1-2 (harden 2, isolate 0.25/min, restore 1)]": -0.0478449158741629,
+   "net[round3 (harden 1, isolate 0.125/min, restore 0.5)]": -0.022844915874162892
+  }
+ ],
+ "calibrations": {
+  "round1-2 (harden 2, isolate 0.25/min, restore 1)": [
+   2.0,
+   0.25,
+   1.0
+  ],
+  "round3 (harden 1, isolate 0.125/min, restore 0.5)": [
+   1.0,
+   0.125,
+   0.5
+  ]
+ },
+ "B_blue": 20.0,
+ "cases": [
+  [
+   "during",
+   "S3",
+   "0",
+   "(5, 8, 12)"
+  ],
+  [
+   "after",
+   "S3",
+   "0",
+   "(21, 25, 30)"
+  ],
+  [
+   "random",
+   "random",
+   "0",
+   "(5, 15, 25)"
+  ],
+  [
+   "random",
+   "random",
+   "1",
+   "(5, 15, 25)"
+  ],
+  [
+   "random",
+   "random",
+   "2",
+   "(5, 15, 25)"
+  ]
+ ],
+ "wall_s": 147.35446890000003,
+ "code_sha256": {
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/agents.py": "6ab752b463979794539d2168339b2b5d2e46144aff95ae4828aab7f6d86687c5",
+  "src/baselines.py": "a2a386f73e1f2de26ad89db602693880568808cdd5dba6a523d49fc424ab366d",
+  "src/causal.py": "eb7b839e85001197a08d389ea880bf0f79ddc2ef267b9e7bf5d38e71715538fb",
+  "src/common.py": "71a321d27300595afa3fd38e6005f27b5f83c206578441d994af17bd52234b02",
+  "src/config.py": "164b9c25e23cb33ad5bf484f684f64ee3e6d95c42bdb6e3710de12ab50684f2e",
+  "src/d1bridge.py": "4f3025d231cbfa3742dd12e97e584ddba031b96b058dbeadb2e59cec605339ec",
+  "src/env.py": "5bd83140e069667b66187f62b9008cbdd0aa9beb8112695b92e263fe4581c1b6",
+  "src/observation.py": "2ac203e02ad56d3f4441ef662e155eb2369112e7c0b18b42208c35016c62d03b",
+  "src/plotting.py": "04b8aa29edcebea750f4ede716cd664b48803868632bb37b2efc37b695d5e44f",
+  "src/red.py": "3688303fe7381765b223584892979789d92e019647c12f9f7540f4ed1e40c1bb",
+  "src/twin.py": "b569d0599a2f0be39a7ea37044c3dd404ba0e3d1db8553106918ccecf7e6078c",
+  "experiments/e1_figures.py": "9ce16f2bc7833c3bccfeff3de2f88605c5843665279b737d9df6a35d66c124a8",
+  "experiments/e1_throughput.py": "982b6620e1edf03d303a9de51c9b5877195cadac8b4532d96952e87cd9530597",
+  "experiments/e1_verification.py": "bed0588b16c73f640afc2d0427a4717106de4b47ccd938e1347e7d5bcf042f6e",
+  "experiments/e2_action_calibration.py": "18749babd70deb5544e8ce6279b5dadff29452796c5a71966ef502f07636235c",
+  "experiments/e2_baselines.py": "a2a68728e865c98b989ff313168e18052a89cc0689bd11425e543b48689e96fe",
+  "experiments/e2_figures.py": "a7c5d9f66b21b07bedd420e70ef3379540cbdbdfc72fd71f5a99a875739e3d4b",
+  "experiments/e3_causal_discovery.py": "3ef511500ff82071f7561f7137b3bbcce1bc50951259144502107396be16e1e2",
+  "experiments/e3_figures.py": "f45edb592a8dcab1d5b537c73dada28bf59895fb759ea9c4952e9d2a48845443"
+ },
+ "env": {
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "logical_cpus": 6,
+  "OMP_NUM_THREADS": "1",
+  "date": "2026-12-12 05:26:49",
+  "cpu_percent_at_start": 36.8,
+  "joblib": "1.6.0",
+  "torch": "2.14.0+cpu",
+  "tensorly": "0.10.0",
+  "pandas": "2.3.3",
+  "matplotlib": "3.11.2"
+ }
+}

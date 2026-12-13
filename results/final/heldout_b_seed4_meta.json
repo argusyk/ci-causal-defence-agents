@@ -1,0 +1,32 @@
+{
+ "seed": 4,
+ "wall_s": 582.2074536999999,
+ "n_rows": 1240,
+ "part": "B",
+ "odrift": {
+  "recall": [
+   0.8401526076664456,
+   0.19207408550828464,
+   0.5323990020546197,
+   0.44687027758823217
+  ],
+  "fpr": 0.09,
+  "source": "sealed held-out spec O-drift: D2 refined_all recalls (r3_t2.json) with stage B x 0.20/0.57 and stage C x 0.52/0.77 (R4/standard ratios as given in the spec), per-window FPR 0.090"
+ },
+ "spec_sha256": "dad8802f951cd41b77da0a77ab07e4a4368cd1c2d41e6a4d55122ec072f976de",
+ "env": {
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "logical_cpus": 6,
+  "OMP_NUM_THREADS": "1",
+  "date": "2026-12-12 20:57:08",
+  "cpu_percent_at_start": 69.6,
+  "joblib": "1.6.0",
+  "torch": "2.14.0+cpu",
+  "tensorly": "0.10.0",
+  "pandas": "2.3.3",
+  "matplotlib": "3.11.2"
+ }
+}

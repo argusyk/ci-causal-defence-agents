@@ -1,0 +1,24 @@
+
+===== 2026-12-12 19:28:08 launch d3_final_e7_none_s6
+19:28:12 final_run e7 none 6 -> <local path>\D3_causal_rl\results\final
+[e7 none P-cm-M1 s6] it 5 ep 80: ret -1.462 L 1.266 cost 3.9 H/I/R 2.2/2.6/2.1 ent 0.21 kl 0.0002 t 6.2s
+[e7 none P-cm-M1 s6] it 10 ep 160: ret -1.437 L 1.242 cost 3.9 H/I/R 2.4/2.8/1.7 ent 0.19 kl 0.0004 t 6.0s
+[e7 none P-cm-M1 s6] it 15 ep 240: ret -1.454 L 1.262 cost 3.8 H/I/R 1.8/3.2/2.4 ent 0.19 kl 0.0005 t 6.0s
+[e7 none P-cm-M1 s6] it 20 ep 320: ret -1.377 L 1.225 cost 3.0 H/I/R 1.6/2.1/1.9 ent 0.15 kl 0.0003 t 6.2s
+[e7 none P-cm-M1 s6] it 25 ep 400: ret -1.339 L 1.193 cost 2.9 H/I/R 1.6/2.1/1.6 ent 0.13 kl 0.0006 t 4.9s
+[e7 none P-cm-M1 s6] it 30 ep 480: ret -1.222 L 1.071 cost 3.0 H/I/R 1.4/3.1/1.6 ent 0.14 kl 0.0003 t 6.1s
+[e7 none P-cm-M1 s6] it 35 ep 560: ret -1.397 L 1.251 cost 2.9 H/I/R 1.9/2.6/0.7 ent 0.13 kl 0.0003 t 5.3s
+[e7 none P-cm-M1 s6] it 40 ep 640: ret -1.419 L 1.266 cost 3.1 H/I/R 1.9/3.1/0.8 ent 0.14 kl 0.0028 t 6.7s
+[e7 none P-cm-M1 s6] it 45 ep 720: ret -1.129 L 1.033 cost 1.9 H/I/R 1.4/0.9/0.5 ent 0.07 kl 0.0007 t 5.2s
+[e7 none P-cm-M1 s6] it 50 ep 800: ret -1.123 L 0.976 cost 2.9 H/I/R 2.2/1.5/0.8 ent 0.09 kl 0.0001 t 5.4s
+[e7 none P-cm-M1 s6] it 55 ep 880: ret -1.242 L 1.071 cost 3.4 H/I/R 3.0/0.7/0.5 ent 0.10 kl 0.0007 t 5.0s
+[e7 none P-cm-M1 s6] it 60 ep 960: ret -1.022 L 0.805 cost 4.3 H/I/R 3.6/1.0/1.1 ent 0.10 kl 0.0007 t 4.6s
+[e7 none P-cm-M1 s6] it 65 ep 1040: ret -0.905 L 0.683 cost 4.4 H/I/R 3.6/1.0/1.2 ent 0.10 kl 0.0007 t 5.0s
+[e7 none P-cm-M1 s6] it 70 ep 1120: ret -1.015 L 0.811 cost 4.1 H/I/R 3.7/0.9/0.3 ent 0.10 kl 0.0011 t 4.6s
+[e7 none P-cm-M1 s6] it 75 ep 1200: ret -0.948 L 0.743 cost 4.1 H/I/R 3.4/1.5/0.6 ent 0.10 kl -0.0007 t 6.3s
+[e7 none P-cm-M1 s6] it 80 ep 1280: ret -0.896 L 0.705 cost 3.8 H/I/R 3.2/1.0/0.6 ent 0.08 kl 0.0007 t 5.1s
+[e7 none P-cm-M1 s6] it 85 ep 1360: ret -1.154 L 0.926 cost 4.6 H/I/R 3.9/1.6/0.5 ent 0.08 kl 0.0010 t 6.0s
+[e7 none P-cm-M1 s6] it 90 ep 1440: ret -1.114 L 0.910 cost 4.1 H/I/R 3.6/1.2/0.3 ent 0.07 kl -0.0001 t 5.2s
+[e7 none P-cm-M1 s6] it 95 ep 1520: ret -1.157 L 0.948 cost 4.2 H/I/R 3.9/1.0/0.1 ent 0.07 kl -0.0000 t 5.4s
+[e7 none P-cm-M1 s6] it 100 ep 1600: ret -1.138 L 0.913 cost 4.5 H/I/R 4.1/1.6/0.1 ent 0.08 kl 0.0008 t 5.7s
+19:37:37 done e7 none 6

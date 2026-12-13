@@ -1,0 +1,21 @@
+[e4_runs P-dec s1] it 5 ep 80: ret -1.691 L 1.360 cost 6.6 H/I/R 4.2/3.2/3.2 ent 0.26 kl 0.0012 t 6.8s
+[e4_runs P-dec s1] it 10 ep 160: ret -1.532 L 1.195 cost 6.8 H/I/R 4.8/2.8/2.5 ent 0.22 kl 0.0007 t 6.0s
+[e4_runs P-dec s1] it 15 ep 240: ret -1.310 L 1.013 cost 5.9 H/I/R 4.8/2.2/1.1 ent 0.19 kl 0.0013 t 6.4s
+[e4_runs P-dec s1] it 20 ep 320: ret -1.243 L 1.002 cost 4.8 H/I/R 4.1/0.6/1.1 ent 0.15 kl -0.0002 t 4.2s
+[e4_runs P-dec s1] it 25 ep 400: ret -1.164 L 0.917 cost 4.9 H/I/R 4.4/1.3/0.3 ent 0.12 kl 0.0010 t 6.3s
+[e4_runs P-dec s1] it 30 ep 480: ret -1.344 L 1.129 cost 4.3 H/I/R 3.6/1.1/0.8 ent 0.12 kl 0.0004 t 5.4s
+[e4_runs P-dec s1] it 35 ep 560: ret -1.089 L 0.871 cost 4.4 H/I/R 3.8/1.7/0.4 ent 0.10 kl 0.0017 t 5.3s
+[e4_runs P-dec s1] it 40 ep 640: ret -1.113 L 0.891 cost 4.4 H/I/R 3.5/1.2/1.2 ent 0.11 kl 0.0010 t 5.2s
+[e4_runs P-dec s1] it 45 ep 720: ret -1.176 L 0.921 cost 5.1 H/I/R 4.2/0.5/1.4 ent 0.12 kl 0.0002 t 6.7s
+[e4_runs P-dec s1] it 50 ep 800: ret -1.081 L 0.850 cost 4.6 H/I/R 3.6/0.6/1.8 ent 0.10 kl 0.0002 t 5.6s
+[e4_runs P-dec s1] it 55 ep 880: ret -1.364 L 1.206 cost 3.2 H/I/R 2.7/0.5/0.7 ent 0.08 kl 0.0004 t 4.4s
+[e4_runs P-dec s1] it 60 ep 960: ret -1.150 L 0.932 cost 4.4 H/I/R 3.5/0.7/1.4 ent 0.12 kl 0.0002 t 4.5s
+[e4_runs P-dec s1] it 65 ep 1040: ret -1.247 L 1.044 cost 4.1 H/I/R 3.5/0.9/0.7 ent 0.09 kl 0.0013 t 5.7s
+[e4_runs P-dec s1] it 70 ep 1120: ret -1.023 L 0.851 cost 3.4 H/I/R 3.1/0.5/0.4 ent 0.06 kl 0.0010 t 4.8s
+[e4_runs P-dec s1] it 75 ep 1200: ret -1.166 L 1.024 cost 2.8 H/I/R 2.7/0.2/0.2 ent 0.05 kl -0.0003 t 4.7s
+[e4_runs P-dec s1] it 80 ep 1280: ret -0.943 L 0.803 cost 2.8 H/I/R 2.6/0.4/0.2 ent 0.05 kl 0.0017 t 4.8s
+[e4_runs P-dec s1] it 85 ep 1360: ret -1.266 L 1.110 cost 3.1 H/I/R 2.8/0.1/0.6 ent 0.06 kl 0.0008 t 5.1s
+[e4_runs P-dec s1] it 90 ep 1440: ret -1.027 L 0.922 cost 2.1 H/I/R 1.9/0.4/0.2 ent 0.05 kl -0.0000 t 4.1s
+[e4_runs P-dec s1] it 95 ep 1520: ret -1.138 L 0.945 cost 3.8 H/I/R 3.3/0.9/0.6 ent 0.08 kl -0.0005 t 4.9s
+[e4_runs P-dec s1] it 100 ep 1600: ret -1.061 L 0.917 cost 2.9 H/I/R 2.6/0.6/0.2 ent 0.06 kl 0.0004 t 6.2s
+done P-dec seed 1: 540 s

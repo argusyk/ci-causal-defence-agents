@@ -1,0 +1,7 @@
+[e4_pilot P-dec s0] it 5 ep 80: ret -2.006 L 1.006 cost 20.0 H/I/R 45.8/46.8/42.0 ent 1.38 kl -0.0000 t 6.5s
+[e4_pilot P-dec s0] it 10 ep 160: ret -1.995 L 0.995 cost 20.0 H/I/R 43.2/47.2/41.4 ent 1.38 kl 0.0001 t 8.6s
+[e4_pilot P-dec s0] it 15 ep 240: ret -2.048 L 1.048 cost 20.0 H/I/R 43.2/42.3/40.2 ent 1.36 kl 0.0005 t 7.5s
+[e4_pilot P-dec s0] it 20 ep 320: ret -2.067 L 1.067 cost 20.0 H/I/R 47.5/42.4/40.5 ent 1.37 kl 0.0003 t 7.8s
+[e4_pilot P-dec s0] it 25 ep 400: ret -1.883 L 0.883 cost 20.0 H/I/R 51.4/43.2/37.7 ent 1.36 kl 0.0006 t 6.7s
+[e4_pilot P-dec s0] it 30 ep 480: ret -1.844 L 0.844 cost 20.0 H/I/R 49.0/48.6/40.6 ent 1.36 kl -0.0001 t 7.8s
+[e4_pilot P-dec s0] it 35 ep 560: ret -1.932 L 0.932 cost 20.0 H/I/R 46.9/44.1/40.5 ent 1.36 kl 0.0003 t 7.3s

@@ -1,0 +1,22 @@
+[P-dec-ws s2] warm start: acc [0.976 0.982 0.98 ] harden recall 0.696 critic R2 0.700
+[r12 ws P-dec s2] it 5 ep 80: ret -1.602 L 0.938 cost 13.3 H/I/R 10.7/3.1/4.2 ent 0.30 kl 0.0023 t 8.7s
+[r12 ws P-dec s2] it 10 ep 160: ret -1.627 L 1.083 cost 10.9 H/I/R 8.7/2.6/3.1 ent 0.27 kl 0.0010 t 7.7s
+[r12 ws P-dec s2] it 15 ep 240: ret -1.440 L 0.844 cost 11.9 H/I/R 10.1/2.8/2.3 ent 0.25 kl 0.0014 t 6.1s
+[r12 ws P-dec s2] it 20 ep 320: ret -1.523 L 1.034 cost 9.8 H/I/R 8.1/1.8/2.4 ent 0.21 kl 0.0003 t 5.9s
+[r12 ws P-dec s2] it 25 ep 400: ret -1.321 L 0.917 cost 8.1 H/I/R 6.9/2.3/1.2 ent 0.17 kl 0.0012 t 5.6s
+[r12 ws P-dec s2] it 30 ep 480: ret -1.429 L 1.065 cost 7.3 H/I/R 6.4/1.5/1.1 ent 0.17 kl 0.0007 t 5.6s
+[r12 ws P-dec s2] it 35 ep 560: ret -1.372 L 0.989 cost 7.7 H/I/R 6.4/2.8/1.2 ent 0.15 kl 0.0018 t 6.5s
+[r12 ws P-dec s2] it 40 ep 640: ret -1.257 L 1.061 cost 3.9 H/I/R 3.4/1.1/0.6 ent 0.13 kl 0.0029 t 6.2s
+[r12 ws P-dec s2] it 45 ep 720: ret -1.215 L 1.049 cost 3.3 H/I/R 3.1/0.3/0.4 ent 0.09 kl 0.0003 t 5.3s
+[r12 ws P-dec s2] it 50 ep 800: ret -1.267 L 1.050 cost 4.3 H/I/R 3.9/0.2/0.7 ent 0.08 kl 0.0007 t 4.7s
+[r12 ws P-dec s2] it 55 ep 880: ret -1.136 L 0.957 cost 3.6 H/I/R 3.2/0.5/0.4 ent 0.07 kl -0.0002 t 5.2s
+[r12 ws P-dec s2] it 60 ep 960: ret -1.383 L 1.211 cost 3.4 H/I/R 3.0/0.2/0.8 ent 0.07 kl 0.0001 t 3.9s
+[r12 ws P-dec s2] it 65 ep 1040: ret -1.062 L 0.860 cost 4.0 H/I/R 3.8/0.1/0.4 ent 0.07 kl 0.0000 t 5.9s
+[r12 ws P-dec s2] it 70 ep 1120: ret -1.062 L 0.918 cost 2.9 H/I/R 2.7/0.2/0.3 ent 0.05 kl 0.0009 t 4.2s
+[r12 ws P-dec s2] it 75 ep 1200: ret -1.178 L 0.975 cost 4.0 H/I/R 3.5/0.6/0.8 ent 0.08 kl 0.0006 t 7.1s
+[r12 ws P-dec s2] it 80 ep 1280: ret -1.324 L 1.134 cost 3.8 H/I/R 3.5/0.2/0.5 ent 0.06 kl 0.0004 t 4.7s
+[r12 ws P-dec s2] it 85 ep 1360: ret -1.267 L 1.088 cost 3.6 H/I/R 3.3/0.1/0.4 ent 0.07 kl 0.0005 t 3.7s
+[r12 ws P-dec s2] it 90 ep 1440: ret -1.282 L 1.099 cost 3.7 H/I/R 3.2/0.4/0.6 ent 0.08 kl 0.0005 t 5.9s
+[r12 ws P-dec s2] it 95 ep 1520: ret -1.145 L 0.982 cost 3.3 H/I/R 2.7/0.9/0.7 ent 0.08 kl 0.0012 t 5.6s
+[r12 ws P-dec s2] it 100 ep 1600: ret -1.164 L 1.044 cost 2.4 H/I/R 1.9/0.9/0.5 ent 0.08 kl 0.0003 t 6.0s
+done P-dec-ws seed 2: 588 s

@@ -1,0 +1,101 @@
+{
+ "written": "2026-12-12 21:24:12",
+ "frozen_config_sha256": "8a7d0d00ffb0be484860ce6f040bd9a6a2e63f100618dcc1dcb3a9d1608d6547",
+ "frozen_code_files_changed_since_freeze": [],
+ "d1_unchanged": true,
+ "orchestration_scripts_sha256": {
+  "experiments/final_run.py": "396efb4cdfac99db1ff824cf661dfb5271a591e04ec4791b366f5a5e781e9a95",
+  "experiments/final_scheduler.py": "de44dcbbe9904e99c2190adbd079d09476c022258c87c9ae15d0892ff19861c6",
+  "experiments/final_heldout.py": "ca4de3eeb3818fbc17c6cbbaed988d59d6468c39c70a2d76198eed6ffe189516",
+  "experiments/final_aggregate.py": "4d7eee917fde1d5fdf5c46f157622b6f29be296d86fc4c621317ec125ff89125",
+  "experiments/final_figures.py": "41d71bd6dd2c8eb7d70d0b2003b1a2c9345c05802ca8f5239f3161c1f243bd5a",
+  "experiments/final_resume.py": "990cc13bc45f87c7eb36b797c3b617f114a933477b60c7eb7872c6dd02c7e636",
+  "experiments/final_resume_check.py": "231535410448f5791fc713424e876d7fdbf1b9657a59e290c70eaf54d202286e",
+  "experiments/final_env.py": "9effb690b734c129f5c754a23cde2466b6d4982eadcb688feea527c36f8a31ff",
+  "experiments/start_final_detached.ps1": "dd1425fd52949a537c040de06dac0756e06e11646ee5c7e52e5dc0cabd0b06cc",
+  "experiments/start_final_detached.cmd": "714e5d1e60bb56d38f4df724496d227c982c43f4b5f6c697919a4d713bf83493"
+ },
+ "seeds": [
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "outputs_sha256": {
+  "final_e3.json": "102012ecc75aba8bc57b22a19ebbf68a7834759899e58c2aafb62e5585babe41",
+  "final_e3_discovery.csv": "5955e73cd0e7f5c9e26f2206370fb285d371db33b05b59ff56e03c131988eb49",
+  "final_e2.json": "1a3f5b95077e24e33b6a7115b75935c372cc9d6264dc16177209989d6cda0fc7",
+  "final_e2_baselines_by_red.csv": "eeab78fa5dfb077ef66fced7edea68f1c6969c43c1d277762a7b6d424edf6da7",
+  "final_e4.json": "33e53c72ce908dce036e1c42e78523f42ab1f2b9b7d06d7b73ee9d1be4f91441",
+  "final_e4_table.csv": "9916a41812e3e3e342db9f86e98491a63185f20f712c2b08e06a548a8ce4ac09",
+  "final_e4_paired.csv": "1e8826ba388d72f8aea184a42415194b0ada204792933698d5f0971a3fbe2dd1",
+  "final_e4_paired_all.csv": "243ab46b04702357f75e1a1f79d6ccad61ded8acc27671dc054524dc8e8679c0",
+  "final_e4_eval_with_baselines.csv": "3f61f667e049438a94c21798226752ab08a5f384e8e5efebea892a0f26c101d4",
+  "final_e4_learning_curves.csv": "af92d08cf8bf5de7194e322358cf6ad559d265e893d0a746312d1dcdecd55baa",
+  "final_e5.json": "b4c9f0d458349573b232167304fae4ff58c20a6eb7c2d7213c78b22b6a1f1a68",
+  "final_e5.csv": "c3d07c7f72ea40b867b49dd481b7ddcd42a81ecf257005bc4d46b6035b11625d",
+  "final_e5_samples.csv": "54000595e0c150cb62f5c6f0bd53a3f70751baad7c54746c161568c4e670686f",
+  "final_kstep_samples.csv": "c18df01ea1639c60bbf05c293c48525c4311109e794160c86ab1fc9b284defec",
+  "final_e6.json": "535e727b5c19b8d263e9a7007b763457b348769f9b457a54cce421b9167a68cb",
+  "final_e6_table.csv": "ab39e91d92e1a234444fa9e7d03dd11edcfa615148cbcf32e296d536b6abd6df",
+  "final_e6_paired.csv": "57f9b27ab6fca36b3c3135fb6ffd8abd65387bf3f283ba43f2c03c699a96b43e",
+  "final_e6_eval_episodes.csv": "86fa85e38e51c29077824d1b5bb22ddb8bb33500e32584ae9da59439ad294ec2",
+  "final_e7.json": "d3eb0f84e8dcd9b9355250c2986ecd81afc480ee9c8962d7d2a4330791c8a090",
+  "final_e7_table.csv": "258f4c1c283291f30e34a9c15eee2d3615b4ab4c34dcaac9ea94bb8d14efaf7e",
+  "final_e7_paired.csv": "6c323465e924a79ae04b4bc3cc245d05b894de3c43cf220c638d67965f1018fe",
+  "final_e7_eval_episodes.csv": "76bf237a2b0b34636fcb924d110907507ea3f96c036c536a601e04ebff65cc72",
+  "final_heldout.json": "8d8b471263843a812851d3fabc13ab3425cb83d0a13e7a13ebd45bb245004870",
+  "final_heldout_table.csv": "0ac1751573d54bc5a4760f3e1918d67ea9b49ab505f3605725cc5113cce2ec36",
+  "final_heldout_by_red.csv": "66fd10d0573858059289eb8187d823ee545a2c3a1633196a01646e33400f90c1",
+  "final_heldout_paired.csv": "3b2a69cac5bb2dc041f72063f8915067838d8055af50cc1ea62c7932aa3d03e5",
+  "final_heldout_episodes.csv": "aa4062e66e46d8c3557ecbf1e7e3c77b6d112b0802ec2c7089423b1bbb242c63"
+ },
+ "compute": {
+  "job_h_total": 21.907555555555554,
+  "job_h_by_kind": {
+   "e3": 1.631,
+   "e4": 5.771,
+   "e6": 6.519,
+   "e2": 0.434,
+   "e7": 3.291,
+   "e4eval": 0.327,
+   "hoa": 1.638,
+   "e7eval": 0.665,
+   "hob": 0.795,
+   "e5": 0.351,
+   "kstep": 0.486
+  },
+  "n_jobs_finished": 102,
+  "n_jobs_started": 105,
+  "job_h_note": "sum of elapsed_s over CPU-guard 'end' events (includes short failed attempts; partial runs killed by the PC reboot have no 'end' event and are not counted; they resumed from checkpoints, see results/final/resume_events.jsonl)",
+  "started_without_end": [
+   "d3_final_e7_d2_refined_drift_s4",
+   "d3_final_e7_none_s5",
+   "d3_final_e7_perfect_s4"
+  ],
+  "wall_clock": {
+   "first_log_line": "2026-12-12 12:50:51",
+   "last_log_line": "2026-12-12 21:22:17",
+   "wall_h": 8.52,
+   "log_silences_over_30min": [
+    {
+     "next_line": "2026-12-12 14:52:18",
+     "previous_line": "2026-12-12 13:42:52",
+     "h": 1.16
+    },
+    {
+     "next_line": "2026-12-12 15:26:32",
+     "previous_line": "2026-12-12 14:55:31",
+     "h": 0.52
+    },
+    {
+     "next_line": "2026-12-12 19:06:50",
+     "previous_line": "2026-12-12 18:09:51",
+     "h": 0.95
+    }
+   ],
+   "silence_note": "a silence is either long jobs running (no log line) or an interruption; the PC reboot was 18:14-18:30 (scheduler restarted 19:06:50)"
+  }
+ }
+}

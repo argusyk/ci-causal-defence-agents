@@ -1,0 +1,65 @@
+10:50:50 start: 27 pending, running elsewhere: []
+10:50:51 launched d3_r12_bc pid=10032
+10:51:01 launched d3_r12_ks_orig0 pid=14056
+10:51:11 launched d3_r12_ks_orig1 pid=18404
+10:54:51 finished d3_r12_bc rc=0 output=ok
+10:54:52 launched d3_r12_ks_orig2 pid=16112
+10:58:32 finished d3_r12_ks_orig1 rc=0 output=ok
+10:58:32 launched d3_r12_ws_P-scalar_s0 pid=18072
+10:58:42 finished d3_r12_ks_orig0 rc=0 output=ok
+10:58:43 launched d3_r12_ws_P-dec_s0 pid=14064
+11:01:53 finished d3_r12_ks_orig2 rc=0 output=ok
+11:01:54 launched d3_r12_ws_P-cm-M1_s0 pid=15984
+11:11:34 finished d3_r12_ws_P-scalar_s0 rc=0 output=ok
+11:11:34 launched d3_r12_ws_P-cm-learned_s0 pid=3812
+11:12:14 finished d3_r12_ws_P-dec_s0 rc=0 output=ok
+11:12:15 launched d3_r12_ws_P-cm-oracle_s0 pid=13536
+11:13:55 finished d3_r12_ws_P-cm-M1_s0 rc=0 output=ok
+11:13:55 launched d3_r12_ws_P-scalar_s1 pid=4828
+11:35:21 RESUME after session break (3 interrupted ws runs restart from scratch)
+Traceback (most recent call last):
+  File "<local path>\D3_causal_rl\experiments\r12_scheduler.py", line 10, in <module>
+    from scheduler import ENV, EXP, GUARD, MAX_JOBS, PY, RES, RESEARCH, SEEDS, my_jobs, my_tags
+ModuleNotFoundError: No module named 'scheduler'
+11:35:40 start: 20 pending, running elsewhere: []
+11:35:40 launched d3_r12_ws_P-cm-learned_s0 pid=8372
+11:35:50 launched d3_r12_ws_P-cm-oracle_s0 pid=5460
+11:36:00 launched d3_r12_ws_P-scalar_s1 pid=17668
+11:47:11 finished d3_r12_ws_P-cm-learned_s0 rc=0 output=ok
+11:47:11 finished d3_r12_ws_P-cm-oracle_s0 rc=0 output=ok
+11:47:11 launched d3_r12_ws_P-dec_s1 pid=17340
+11:47:21 launched d3_r12_ws_P-cm-M1_s1 pid=17860
+11:48:31 finished d3_r12_ws_P-scalar_s1 rc=0 output=ok
+11:48:31 launched d3_r12_ws_P-cm-learned_s1 pid=16860
+11:57:42 finished d3_r12_ws_P-dec_s1 rc=0 output=ok
+11:57:42 finished d3_r12_ws_P-cm-M1_s1 rc=0 output=ok
+11:57:42 launched d3_r12_ws_P-cm-oracle_s1 pid=7052
+11:57:52 launched d3_r12_ws_P-scalar_s2 pid=6056
+11:58:32 finished d3_r12_ws_P-cm-learned_s1 rc=0 output=ok
+11:58:32 launched d3_r12_ws_P-dec_s2 pid=19344
+12:07:13 finished d3_r12_ws_P-cm-oracle_s1 rc=0 output=ok
+12:07:13 launched d3_r12_ws_P-cm-M1_s2 pid=19156
+12:07:53 finished d3_r12_ws_P-scalar_s2 rc=0 output=ok
+12:07:53 launched d3_r12_ws_P-cm-learned_s2 pid=7596
+12:08:33 finished d3_r12_ws_P-dec_s2 rc=0 output=ok
+12:08:33 launched d3_r12_ws_P-cm-oracle_s2 pid=12284
+12:18:14 finished d3_r12_ws_P-cm-M1_s2 rc=0 output=ok
+12:18:14 finished d3_r12_ws_P-cm-learned_s2 rc=0 output=ok
+12:18:15 launched d3_r12_eval_s0 pid=15392
+12:18:25 finished d3_r12_ws_P-cm-oracle_s2 rc=0 output=ok
+12:18:25 launched d3_r12_eval_s1 pid=17276
+12:18:35 launched d3_r12_eval_s2 pid=17320
+12:22:15 finished d3_r12_eval_s1 rc=0 output=ok
+12:22:15 launched d3_r12_ks_ws0 pid=15076
+12:22:55 finished d3_r12_eval_s0 rc=0 output=ok
+12:22:55 finished d3_r12_eval_s2 rc=0 output=ok
+12:22:55 inline inline_r12_ws_aggregate
+12:23:10 inline inline_r12_ws_aggregate rc=0
+12:23:20 launched d3_r12_ks_ws1 pid=16996
+12:23:30 launched d3_r12_ks_ws2 pid=5200
+12:26:11 finished d3_r12_ks_ws2 rc=0 output=ok
+12:27:41 finished d3_r12_ks_ws0 rc=0 output=ok
+12:28:41 finished d3_r12_ks_ws1 rc=0 output=ok
+12:28:41 inline inline_r12_ks_aggregate
+12:28:49 inline inline_r12_ks_aggregate rc=0
+12:28:59 scheduler done

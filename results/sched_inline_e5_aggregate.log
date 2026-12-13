@@ -1,0 +1,24 @@
+                n  rho_12  sign_12  top_12  rho_13  sign_13  top_13  n_null_12  rho_nan
+variant                                                                                
+P-scalar      210   0.042    0.563   0.157   0.182    0.630   0.648         44       44
+P-dec         210   0.047    0.520   0.112   0.244    0.667   0.805         50       50
+P-cm-M1       210   0.027    0.533   0.088   0.213    0.675   0.800         50       50
+P-cm-learned  210   0.051    0.585   0.119   0.243    0.710   0.814         50       50
+P-cm-oracle   210   0.027    0.552   0.150   0.220    0.680   0.852         50       50
+P-tucker      210  -0.018    0.560   0.156   0.184    0.695   0.871         50       50
+              rho_12  sign_12  top_12
+variant                              
+P-scalar       0.143    0.580   0.171
+P-dec          0.117    0.555   0.124
+P-cm-M1        0.072    0.555   0.105
+P-cm-learned   0.103    0.605   0.133
+P-cm-oracle    0.074    0.594   0.152
+P-tucker       0.035    0.591   0.190
+{'P-scalar_seed0': {'posthoc_critic_R2_train': 0.6969032883644104}, 'P-scalar_seed1': {'posthoc_critic_R2_train': 0.7165538966655731}, 'P-scalar_seed2': {'posthoc_critic_R2_train': 0.7297499477863312}}
+              pooled_rho_per_channel_median  rho_sum12_across_samples  rho_cost_across_samples  norm_ratio_pred_true_median  true_abs_median  chance_top  chance_sign
+P-scalar                              0.137                     0.192                    0.238                       13.264              0.0       0.083          0.5
+P-dec                                 0.119                     0.069                    0.571                        9.098              0.0       0.083          0.5
+P-cm-M1                               0.143                     0.069                    0.562                        7.319              0.0       0.083          0.5
+P-cm-learned                          0.212                     0.269                    0.660                        9.147              0.0       0.083          0.5
+P-cm-oracle                           0.156                     0.151                    0.623                       10.499              0.0       0.083          0.5
+P-tucker                              0.199                     0.196                    0.649                        6.228              0.0       0.083          0.5

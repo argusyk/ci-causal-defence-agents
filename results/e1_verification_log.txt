@@ -1,0 +1,42 @@
+D1 integrity True
+fast f {'n_states': 500, 'max_rel_diff_inf_norm': {'adaptive=False': 4.198424186323797e-16, 'adaptive=True': 4.49484047087994e-16}}
+jac {'n_states': 20, 'max_rel_frobenius': 5.039131813030522e-12, 'max_rel_entry_large': 9.468441883110545e-07, 'missing_entries': 0}
+     p0  adaptive   env_tol  max_abs_ds_vs_d1_fresh  max_abs_dc_vs_d1_fresh  max_abs_ds_vs_d1_saved_float32  max_abs_dL_vs_d1_e3_tensors  L_mean_env  L_mean_d1_e3  env_steps  env_wall_s  d1_steps  d1_wall_s
+0   0.5     False  rtol1e-6            9.465804e-07            1.654097e-07                    9.487516e-07                 1.221652e-07    0.109960      0.109960        611    1.592039       327   0.761991
+1   0.5     False  rtol1e-4            1.346504e-05            1.169445e-04                    1.345933e-05                 6.226949e-07    0.109959      0.109960        403    0.928930       327   0.761991
+2   0.5      True  rtol1e-6            9.139145e-07            1.338009e-07                    9.143407e-07                 1.284345e-07    0.050568      0.050568        686    1.774254       403   1.052028
+3   0.5      True  rtol1e-4            6.825781e-06            4.045007e-05                    6.803874e-06                 1.694158e-07    0.050568      0.050568        413    0.969200       403   1.052028
+4   0.7     False  rtol1e-6            1.026385e-06            1.291434e-07                    1.026060e-06                 1.560436e-07    0.068907      0.068907        610    1.559563       306   0.720912
+5   0.7     False  rtol1e-4            9.023691e-06            6.571752e-05                    9.036097e-06                 5.816375e-07    0.068907      0.068907        400    0.921504       306   0.720912
+6   0.7      True  rtol1e-6            9.869048e-07            1.424412e-07                    9.939041e-07                 1.315831e-07    0.035276      0.035276        630    1.640218       332   0.839063
+7   0.7      True  rtol1e-4            4.913993e-06            3.348882e-05                    4.918600e-06                 2.562573e-07    0.035276      0.035276        410    0.971878       332   0.839063
+8   0.9     False  rtol1e-6            9.420312e-07            6.169715e-08                    9.571228e-07                 1.398623e-07    0.020593      0.020593        580    1.445002       257   0.607293
+9   0.9     False  rtol1e-4            1.448908e-05            2.868895e-05                    1.450675e-05                 6.580474e-07    0.020594      0.020593        408    0.916261       257   0.607293
+10  0.9      True  rtol1e-6            1.207717e-06            6.261832e-08                    1.229275e-06                 1.845212e-07    0.017924      0.017924        613    1.567475       307   0.805295
+11  0.9      True  rtol1e-4            2.655858e-06            2.637575e-05                    2.654474e-06                 2.092518e-07    0.017924      0.017924        399    0.935824       307   0.805295
+restart {'checkpoint_restore_max_abs_dX': 0.0, 'checkpoint_restore_max_abs_dR': 0.0, 'checkpoint_restore_max_abs_dObs': 0.0, 'uninterrupted_max_abs_ds': {'0.0001': 0.00015977386827059625, '1e-06': 1.6192071572440625e-07}, 'uninterrupted_max_abs_dc': {'0.0001': 0.0001496417728247268, '1e-06': 5.89384184845887e-07}}
+rtol {
+ "0.0001": {
+  "n": 18,
+  "n_actions_identical": 18,
+  "max_abs_ds_epoch_end(identical actions)": 4.5230964068054824e-05,
+  "max_abs_dL(identical actions)": 5.756904604345414e-06,
+  "max_abs_dreward(identical actions)": 6.868147926688412e-07,
+  "mean_wall_s": 0.979972122222307,
+  "mean_steps": 434.94444444444446
+ },
+ "0.001": {
+  "n": 18,
+  "n_actions_identical": 18,
+  "max_abs_ds_epoch_end(identical actions)": 0.003599031747752446,
+  "max_abs_dL(identical actions)": 0.0002978451545136429,
+  "max_abs_dreward(identical actions)": 7.038850956815981e-05,
+  "mean_wall_s": 0.6577080000000579,
+  "mean_steps": 303.8333333333333
+ },
+ "1e-06": {
+  "mean_wall_s": 5.026095194444451,
+  "mean_steps": 2329.3888888888887
+ }
+}
+E1 verification done in 114 s

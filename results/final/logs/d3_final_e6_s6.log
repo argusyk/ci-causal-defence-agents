@@ -1,0 +1,98 @@
+14:52:23 final_run e6 6 -> <local path>\D3_causal_rl\results\final
+[e6 r1 red s6] ep 80: red ret 0.535 blue L 1.376 effort 76 ent 1.87
+[e6 r1 red s6] ep 160: red ret 0.489 blue L 1.133 effort 58 ent 1.70
+[e6 r1 red s6] ep 240: red ret 0.378 blue L 0.821 effort 40 ent 1.28
+[e6 r1 red s6] ep 320: red ret 0.413 blue L 0.778 effort 33 ent 1.23
+[e6 r1 red s6] ep 400: red ret 0.385 blue L 0.693 effort 28 ent 1.01
+[e6 r1 red s6] ep 480: red ret 0.404 blue L 0.678 effort 25 ent 0.87
+[e6 r1 red s6] ep 560: red ret 0.387 blue L 0.629 effort 22 ent 0.86
+[e6 r1 red s6] ep 640: red ret 0.488 blue L 0.823 effort 30 ent 0.98
+[e6 r1 red s6] ep 720: red ret 0.532 blue L 0.947 effort 37 ent 1.02
+[e6 r1 co P-cm-M1 s6] it 5 ep 80: ret -1.055 L 0.824 cost 4.6 H/I/R 3.6/3.6/0.3 ent 0.10 kl -0.0002 t 6.3s
+[e6 r1 co P-cm-M1 s6] it 10 ep 160: ret -1.161 L 0.833 cost 6.6 H/I/R 5.3/4.4/0.3 ent 0.14 kl 0.0022 t 9.2s
+[e6 r1 co P-cm-M1 s6] it 15 ep 240: ret -1.008 L 0.795 cost 4.3 H/I/R 3.8/1.6/0.2 ent 0.08 kl 0.0005 t 6.7s
+[e6 r1 co P-cm-M1 s6] it 20 ep 320: ret -0.867 L 0.672 cost 3.9 H/I/R 3.5/1.1/0.2 ent 0.06 kl 0.0000 t 7.0s
+[e6 r2 red s6] ep 80: red ret 0.351 blue L 0.670 effort 29 ent 0.85
+[e6 r2 red s6] ep 160: red ret 0.385 blue L 0.714 effort 30 ent 0.81
+[e6 r2 red s6] ep 240: red ret 0.415 blue L 0.798 effort 34 ent 0.93
+[e6 r2 red s6] ep 320: red ret 0.430 blue L 0.858 effort 39 ent 1.02
+[e6 r2 red s6] ep 400: red ret 0.421 blue L 0.894 effort 43 ent 1.01
+[e6 r2 red s6] ep 480: red ret 0.477 blue L 0.972 effort 45 ent 0.98
+[e6 r2 red s6] ep 560: red ret 0.466 blue L 0.994 effort 48 ent 0.98
+[e6 r2 red s6] ep 640: red ret 0.492 blue L 1.028 effort 48 ent 0.89
+[e6 r2 red s6] ep 720: red ret 0.460 blue L 0.995 effort 48 ent 0.90
+[e6 r2 co P-cm-M1 s6] it 25 ep 400: ret -1.227 L 0.974 cost 5.1 H/I/R 4.6/1.4/0.3 ent 0.08 kl 0.0017 t 8.0s
+[e6 r2 co P-cm-M1 s6] it 30 ep 480: ret -1.264 L 0.936 cost 6.5 H/I/R 5.9/1.9/0.2 ent 0.08 kl 0.0008 t 7.6s
+[e6 r2 co P-cm-M1 s6] it 35 ep 560: ret -1.042 L 0.803 cost 4.8 H/I/R 4.4/1.1/0.2 ent 0.06 kl 0.0011 t 8.0s
+[e6 r2 co P-cm-M1 s6] it 40 ep 640: ret -1.068 L 0.770 cost 6.0 H/I/R 5.5/1.4/0.2 ent 0.07 kl 0.0008 t 8.2s
+[e6 ctrl P-cm-M1 s6] it 5 ep 80: ret -0.945 L 0.778 cost 3.3 H/I/R 2.7/2.2/0.2 ent 0.06 kl 0.0006 t 5.9s
+[e6 ctrl P-cm-M1 s6] it 10 ep 160: ret -1.055 L 0.883 cost 3.4 H/I/R 2.4/3.8/0.1 ent 0.07 kl 0.0014 t 5.8s
+[e6 ctrl P-cm-M1 s6] it 15 ep 240: ret -1.161 L 0.971 cost 3.8 H/I/R 2.8/3.9/0.1 ent 0.07 kl 0.0008 t 6.0s
+[e6 ctrl P-cm-M1 s6] it 20 ep 320: ret -1.132 L 0.966 cost 3.3 H/I/R 2.6/2.8/0.1 ent 0.05 kl -0.0000 t 5.2s
+[e6 ctrl P-cm-M1 s6] it 25 ep 400: ret -1.190 L 1.045 cost 2.9 H/I/R 2.6/0.9/0.1 ent 0.04 kl 0.0002 t 5.6s
+[e6 ctrl P-cm-M1 s6] it 30 ep 480: ret -1.041 L 0.882 cost 3.2 H/I/R 2.9/1.1/0.1 ent 0.04 kl 0.0008 t 4.4s
+[e6 ctrl P-cm-M1 s6] it 35 ep 560: ret -1.043 L 0.898 cost 2.9 H/I/R 2.4/0.6/0.6 ent 0.05 kl 0.0019 t 5.1s
+[e6 ctrl P-cm-M1 s6] it 40 ep 640: ret -1.102 L 0.954 cost 3.0 H/I/R 2.5/1.4/0.2 ent 0.05 kl 0.0019 t 5.6s
+[e6 exploit-E4 red s6] ep 80: red ret 0.475 blue L 1.221 effort 67 ent 1.90
+[e6 exploit-E4 red s6] ep 160: red ret 0.483 blue L 1.031 effort 49 ent 1.51
+[e6 exploit-E4 red s6] ep 240: red ret 0.396 blue L 0.699 effort 27 ent 1.07
+[e6 exploit-E4 red s6] ep 320: red ret 0.479 blue L 0.866 effort 35 ent 0.89
+[e6 exploit-E4 red s6] ep 400: red ret 0.414 blue L 0.677 effort 24 ent 0.75
+[e6 exploit-E4 red s6] ep 480: red ret 0.389 blue L 0.628 effort 22 ent 0.71
+[e6 exploit-E4 red s6] ep 560: red ret 0.410 blue L 0.649 effort 22 ent 0.62
+[e6 exploit-E4 red s6] ep 640: red ret 0.437 blue L 0.666 effort 21 ent 0.66
+[e6 exploit-E4 red s6] ep 720: red ret 0.414 blue L 0.658 effort 22 ent 0.59
+[e6 exploit-E4 red s6] ep 800: red ret 0.487 blue L 0.766 effort 25 ent 0.55
+[e6 exploit-E4 red s6] ep 880: red ret 0.466 blue L 0.725 effort 23 ent 0.50
+[e6 exploit-E4 red s6] ep 960: red ret 0.473 blue L 0.724 effort 23 ent 0.43
+[e6 exploit-E4 red s6] ep 1040: red ret 0.492 blue L 0.741 effort 22 ent 0.44
+[e6 exploit-E4 red s6] ep 1120: red ret 0.478 blue L 0.740 effort 24 ent 0.40
+[e6 exploit-E4 red s6] ep 1200: red ret 0.516 blue L 0.806 effort 26 ent 0.42
+[e6 exploit-E4 red s6] ep 1280: red ret 0.517 blue L 0.809 effort 26 ent 0.42
+[e6 exploit-E4 red s6] ep 1360: red ret 0.541 blue L 0.837 effort 27 ent 0.39
+[e6 exploit-E4 red s6] ep 1440: red ret 0.533 blue L 0.848 effort 28 ent 0.40
+[e6 exploit-E4 red s6] ep 1520: red ret 0.541 blue L 0.891 effort 31 ent 0.38
+[e6 exploit-ctrl red s6] ep 80: red ret 0.503 blue L 1.273 effort 69 ent 1.81
+[e6 exploit-ctrl red s6] ep 160: red ret 0.457 blue L 1.069 effort 55 ent 1.51
+[e6 exploit-ctrl red s6] ep 240: red ret 0.443 blue L 0.903 effort 41 ent 1.27
+[e6 exploit-ctrl red s6] ep 320: red ret 0.384 blue L 0.689 effort 28 ent 0.91
+[e6 exploit-ctrl red s6] ep 400: red ret 0.344 blue L 0.598 effort 23 ent 0.79
+[e6 exploit-ctrl red s6] ep 480: red ret 0.300 blue L 0.498 effort 18 ent 0.73
+[e6 exploit-ctrl red s6] ep 560: red ret 0.437 blue L 0.753 effort 28 ent 0.84
+[e6 exploit-ctrl red s6] ep 640: red ret 0.399 blue L 0.705 effort 28 ent 0.74
+[e6 exploit-ctrl red s6] ep 720: red ret 0.427 blue L 0.743 effort 28 ent 0.66
+[e6 exploit-ctrl red s6] ep 800: red ret 0.380 blue L 0.610 effort 21 ent 0.65
+[e6 exploit-ctrl red s6] ep 880: red ret 0.437 blue L 0.718 effort 25 ent 0.62
+[e6 exploit-ctrl red s6] ep 960: red ret 0.472 blue L 0.790 effort 29 ent 0.57
+[e6 exploit-ctrl red s6] ep 1040: red ret 0.482 blue L 0.786 effort 27 ent 0.48
+[e6 exploit-ctrl red s6] ep 1120: red ret 0.439 blue L 0.711 effort 24 ent 0.44
+[e6 exploit-ctrl red s6] ep 1200: red ret 0.430 blue L 0.678 effort 22 ent 0.43
+[e6 exploit-ctrl red s6] ep 1280: red ret 0.446 blue L 0.698 effort 23 ent 0.45
+[e6 exploit-ctrl red s6] ep 1360: red ret 0.463 blue L 0.743 effort 25 ent 0.38
+[e6 exploit-ctrl red s6] ep 1440: red ret 0.471 blue L 0.766 effort 27 ent 0.36
+[e6 exploit-ctrl red s6] ep 1520: red ret 0.459 blue L 0.741 effort 25 ent 0.31
+[e6 exploit-co red s6] ep 80: red ret 0.335 blue L 1.063 effort 66 ent 1.88
+[e6 exploit-co red s6] ep 160: red ret 0.365 blue L 0.925 effort 50 ent 1.67
+[e6 exploit-co red s6] ep 240: red ret 0.278 blue L 0.538 effort 23 ent 1.10
+[e6 exploit-co red s6] ep 320: red ret 0.247 blue L 0.456 effort 19 ent 0.81
+[e6 exploit-co red s6] ep 400: red ret 0.302 blue L 0.544 effort 22 ent 0.90
+[e6 exploit-co red s6] ep 480: red ret 0.242 blue L 0.423 effort 16 ent 0.72
+[e6 exploit-co red s6] ep 560: red ret 0.314 blue L 0.551 effort 21 ent 0.80
+[e6 exploit-co red s6] ep 640: red ret 0.321 blue L 0.545 effort 20 ent 0.78
+[e6 exploit-co red s6] ep 720: red ret 0.301 blue L 0.512 effort 19 ent 0.75
+[e6 exploit-co red s6] ep 800: red ret 0.339 blue L 0.608 effort 24 ent 0.85
+[e6 exploit-co red s6] ep 880: red ret 0.386 blue L 0.660 effort 25 ent 0.75
+[e6 exploit-co red s6] ep 960: red ret 0.342 blue L 0.619 effort 25 ent 0.78
+[e6 exploit-co red s6] ep 1040: red ret 0.385 blue L 0.695 effort 28 ent 0.84
+[e6 exploit-co red s6] ep 1120: red ret 0.423 blue L 0.829 effort 37 ent 0.76
+[e6 exploit-co red s6] ep 1200: red ret 0.387 blue L 0.742 effort 32 ent 0.69
+[e6 exploit-co red s6] ep 1280: red ret 0.398 blue L 0.713 effort 28 ent 0.65
+[e6 exploit-co red s6] ep 1360: red ret 0.390 blue L 0.715 effort 29 ent 0.57
+[e6 exploit-co red s6] ep 1440: red ret 0.420 blue L 0.748 effort 29 ent 0.48
+[e6 exploit-co red s6] ep 1520: red ret 0.401 blue L 0.735 effort 30 ent 0.41
+red           S1     S2     S3  exploiter_E4  exploiter_co  exploiter_ctrl  learned_final  random  switcher
+variant                                                                                                    
+blue_E4   -0.619 -0.637 -1.369        -1.291        -1.310          -1.219         -1.719  -1.187    -1.620
+blue_co   -0.619 -0.675 -1.259        -0.913        -0.960          -0.876         -1.402  -1.151    -1.625
+blue_ctrl -0.596 -0.644 -1.276        -1.167        -1.161          -1.114         -1.611  -1.158    -1.573
+16:03:52 done e6 6

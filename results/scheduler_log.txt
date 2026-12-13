@@ -1,0 +1,21 @@
+07:12:55 launched d3_e4_eval_s0 pid=12144
+07:17:10 finished d3_e4_eval_s0 rc=0 output=ok
+07:17:10 launched d3_e4_eval_s1 pid=15644
+07:20:25 finished d3_e4_eval_s1 rc=0 output=ok
+07:30:25 launched d3_e4_eval_s2 pid=13064
+07:30:40 launched d3_e5_0 pid=9540
+07:30:56 launched d3_e5_1 pid=228
+07:34:41 finished d3_e4_eval_s2 rc=0 output=ok
+07:34:41 inline inline_e4_aggregate
+07:34:49 inline inline_e4_aggregate rc=0
+07:35:04 finished d3_e5_0 rc=0 output=ok
+07:35:04 finished d3_e5_1 rc=0 output=ok
+07:35:04 launched d3_e6_s0 pid=1496
+07:35:19 launched d3_e6_s1 pid=9508
+07:35:34 launched d3_e6_s2 pid=4132
+07:57:50 finished d3_e6_s1 rc=0 output=ok
+07:57:50 launched d3_e7_none_s0 pid=3632
+08:02:35 finished d3_e6_s2 rc=0 output=ok
+08:02:35 launched d3_e7_d2_original_s0 pid=4424
+08:04:50 finished d3_e6_s0 rc=0 output=ok
+08:04:51 launched d3_e7_perfect_s0 pid=16380

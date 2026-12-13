@@ -1,0 +1,23 @@
+16:41:35 final_run e4 P-dec 5 -> <local path>\D3_causal_rl\results\final
+[e4_runs P-dec s5] it 5 ep 80: ret -1.650 L 1.443 cost 4.1 H/I/R 2.2/2.6/2.6 ent 0.23 kl 0.0001 t 7.9s
+[e4_runs P-dec s5] it 10 ep 160: ret -1.256 L 1.003 cost 5.1 H/I/R 3.0/4.2/2.0 ent 0.22 kl 0.0005 t 8.7s
+[e4_runs P-dec s5] it 15 ep 240: ret -1.270 L 0.998 cost 5.4 H/I/R 3.6/2.8/2.4 ent 0.19 kl 0.0004 t 7.0s
+[e4_runs P-dec s5] it 20 ep 320: ret -1.284 L 1.013 cost 5.4 H/I/R 4.1/2.2/1.6 ent 0.19 kl 0.0007 t 6.7s
+[e4_runs P-dec s5] it 25 ep 400: ret -1.304 L 1.027 cost 5.5 H/I/R 3.6/3.8/1.9 ent 0.22 kl -0.0001 t 7.3s
+[e4_runs P-dec s5] it 30 ep 480: ret -1.373 L 1.072 cost 6.0 H/I/R 4.2/2.6/2.2 ent 0.19 kl 0.0016 t 7.6s
+[e4_runs P-dec s5] it 35 ep 560: ret -1.223 L 0.947 cost 5.5 H/I/R 3.6/4.1/1.9 ent 0.19 kl 0.0004 t 8.9s
+[e4_runs P-dec s5] it 40 ep 640: ret -1.299 L 0.996 cost 6.1 H/I/R 4.3/3.8/1.6 ent 0.16 kl 0.0010 t 8.1s
+[e4_runs P-dec s5] it 45 ep 720: ret -1.239 L 0.880 cost 7.2 H/I/R 5.5/5.0/0.9 ent 0.18 kl 0.0012 t 9.1s
+[e4_runs P-dec s5] it 50 ep 800: ret -1.491 L 1.211 cost 5.6 H/I/R 4.4/3.5/0.7 ent 0.18 kl 0.0023 t 8.7s
+[e4_runs P-dec s5] it 55 ep 880: ret -1.418 L 1.134 cost 5.7 H/I/R 4.8/2.6/0.6 ent 0.13 kl 0.0002 t 8.7s
+[e4_runs P-dec s5] it 60 ep 960: ret -1.265 L 1.006 cost 5.2 H/I/R 3.9/4.2/0.4 ent 0.13 kl 0.0005 t 13.1s
+[e4_runs P-dec s5] it 65 ep 1040: ret -1.175 L 0.829 cost 6.9 H/I/R 4.9/6.3/0.8 ent 0.15 kl 0.0006 t 15.5s
+[e4_runs P-dec s5] it 70 ep 1120: ret -1.230 L 0.922 cost 6.2 H/I/R 4.4/6.2/0.4 ent 0.13 kl 0.0003 t 9.5s
+[e4_runs P-dec s5] it 75 ep 1200: ret -1.167 L 0.887 cost 5.6 H/I/R 3.3/8.4/0.4 ent 0.14 kl 0.0017 t 12.0s
+[e4_runs P-dec s5] it 80 ep 1280: ret -1.402 L 1.084 cost 6.4 H/I/R 3.2/11.2/0.6 ent 0.15 kl 0.0007 t 15.8s
+[e4_runs P-dec s5] it 85 ep 1360: ret -1.175 L 0.911 cost 5.3 H/I/R 3.1/7.9/0.5 ent 0.14 kl 0.0016 t 14.8s
+[e4_runs P-dec s5] it 90 ep 1440: ret -1.293 L 0.963 cost 6.6 H/I/R 3.4/10.9/0.9 ent 0.14 kl 0.0009 t 8.9s
+[e4_runs P-dec s5] it 95 ep 1520: ret -1.240 L 0.909 cost 6.6 H/I/R 3.5/11.8/0.4 ent 0.12 kl 0.0020 t 8.6s
+[e4_runs P-dec s5] it 100 ep 1600: ret -1.135 L 0.881 cost 5.1 H/I/R 2.0/11.2/0.6 ent 0.11 kl -0.0003 t 11.4s
+done P-dec seed 5: 1022 s
+16:58:42 done e4 P-dec 5
